@@ -6,11 +6,11 @@ There are two primary file paths both in EML and `Google Drive/udpdata`
 1. `raw`
 2. `project`
 
-Both EML file structures and `udp/data` should resemble each other. 
-e.g.: `raw/infogroup/file_name.ext`
+Both EML file structures and `udp/data` should resemble each other.  
+e.g.: `raw/infogroup/file_name.ext`  
 e.g.: `project/displacement_measure/file_name.ext`
 
-In the case you're doing some primary data cleaning, you may need to produce a subfolder in the `raw` folder. 
+In the case you're doing some primary data cleaning, you may need to produce a subfolder in the `raw` folder.   
 e.g. `raw/evictions/california/clean_up/file_name.ext`
 
 ### Raw files
