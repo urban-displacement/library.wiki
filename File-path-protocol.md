@@ -9,7 +9,7 @@ Put primary datasets and any clean up of those datasets in this directory.
 ### 2. Project files
 Put any final outputs into the respective project folder
 
-Both EML file structures and `udp/data` should resemble each other.  
+Both EML and `udp/data` file structures should resemble each other locally and online.  
 e.g.: `raw/infogroup/file_name.ext`  
 e.g.: `project/displacement_measure/file_name.ext`
 
