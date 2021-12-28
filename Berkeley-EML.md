@@ -40,8 +40,12 @@ In  your computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` 
 ## Using Sublime Text
 [Sublime Text](https://www.sublimetext.com/) is a text editor allowing you to interface with the terminal. This allows us to access the UDP server via terminal without opening Jupyter in your browser. 
 
+*Note: Sublime works best with R files rather than Rmd.*
+
 Be sure to download the program first. [Here](https://data36.com/sublime-text-data-science-remote-server/) and [here](https://bishwarup-paul.medium.com/a-guide-to-using-r-in-sublime-text-27f78b33f872) are blog posts with more instructions. [Here](https://www.makeuseof.com/tag/sublime-text-keyboard-shortcuts-cheat-sheet/) are some useful Sublime shortcuts. 
+
 ### Sublime Workflow
+
 1. If you haven't already, in Sublime Text, install the Sublime packages SendCode and Terminus.
 
     a. Enter [Ctrl+Shift+P] to open the command palette and type “Package Control: Install Package.”
@@ -56,10 +60,16 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
 
     a. When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
 
-5. Type "R" to load R in the terminus.
-6. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
+5. Navigate to the UDP folder with `cd ~udp`
+6. Type "R" to load R in the terminus.
+7. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
 
-*Note: Sublime works best with R files rather than Rmd.*
+### R Working Directory with `here` package
+To streamline your workflow, I suggest using the [`here`](https://here.r-lib.org/) package, which uses relative path names. In other words, if someone else opened your file through another account on a different computer while following the Sublime workflow above, the code should run with the proper file dependencies. 
+
+`here` identifies the working directory as the top folder in the project. If you followed step (5) before running R, your `here::here()` should list the udp folder as the working directory. 
+
+Your code for reading a file will now look something like this: `read_rds(here::here("data", "projects", "displacement_measure", "output", "merged_affh_acs.rds"))`
 
 ### Helpful Commands
 * [Ctrl+d] to log out
