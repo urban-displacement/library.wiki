@@ -37,6 +37,9 @@ Once you have access to the server, you need to know how to log in and run code 
 ### Method 2: Using the terminal
 In  your computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` to log into your EML account or `ssh udp@fargo.berkeley.edu` to log into the project account. You will have to enter your password. Besides "fargo", check out the [other EML hostnames](https://eml.berkeley.edu/ingrid) you can use; any EML hostname except for nerlove.berkeley.edu should give you access to the project account. Please see more details in the **Sublime** section.
 
+### Personal or Project Account?
+While in most cases it doesn't matter which EML account you use, there are a few instances where it matters. For instance, you will only be able to write files to the server with the UDP project account. However, it's beneficial to use your personal account when pushing/pulling to GitHub so that we can keep track of who did what (rather than all changes coming from one account).
+
 ## Using Sublime Text
 [Sublime Text](https://www.sublimetext.com/) is a text editor allowing you to interface with the terminal. This allows us to access the UDP server via terminal without opening Jupyter in your browser. 
 
