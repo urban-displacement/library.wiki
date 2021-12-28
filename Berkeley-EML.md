@@ -26,15 +26,55 @@ Please do not use a null passphrase.
     c. Please send Rowilma the id_rsa.pub so that she can add it to the project account. Please note: SSH access give you global permissions. To avoid collisions (because there are multiple users), please do your work only in your designated subdirectories. Do not read/write or mv/rm any files or directories that do not belong to you.
 
 ## How to log into the server
+Once you have access to the server, you need to know how to log in and run code using server data. There are two ways of doing this:
 
-### Method 1: Using Jupyter
+### Method 1: Using Jupyter in-browser
 1. Go to https://jupyter.econ.berkeley.edu
 2. Log in with EML account. Username is either 'udp' or the beginning of your Berkeley email; password is whatever you chose as your password.
 3. To get to your personal folder, go to ‘users’. Make sure you have a folder in your personal folder called ‘git’ - if not, make one.
 4. You can launch a Notebook (e.g. Python or R Studio) by clicking 'New' and selecting a program in the dropdown. Please note that only one person can be on a notebook on the UDP account at a time, so this method is not preferred.
 
-### Method 2: 
+### Method 2: Using the terminal
 In  your computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` to log into your EML account or `ssh udp@fargo.berkeley.edu` to log into the project account. You will have to enter your password. Besides "fargo", check out the [other EML hostnames](https://eml.berkeley.edu/ingrid) you can use; any EML hostname except for nerlove.berkeley.edu should give you access to the project account. Please see more details in the **Sublime** section.
+
+## Using Sublime Text
+[Sublime Text](https://www.sublimetext.com/) is a text editor allowing you to interface with the terminal. This allows us to access the UDP server via terminal without opening Jupyter in your browser. 
+
+Be sure to download the program first. [Here](https://data36.com/sublime-text-data-science-remote-server/) and [here](https://bishwarup-paul.medium.com/a-guide-to-using-r-in-sublime-text-27f78b33f872) are blog posts with more instructions. [Here](https://www.makeuseof.com/tag/sublime-text-keyboard-shortcuts-cheat-sheet/) are some useful Sublime shortcuts. 
+### Sublime Workflow
+1. If you haven't already, in Sublime Text, install the Sublime packages SendCode and Terminus.
+
+    a. Enter [Ctrl+Shift+P] to open the command palette and type “Package Control: Install Package.”
+
+    b. Type "SendCode" and "Terminus" to download them separately.
+
+    c. Select Terminus using the command “SendCode: Choose Program” in command palette.
+
+2. To use the Sublime terminal through Terminus, enter [Ctrl+Shift+P] to open the command palette. Select “Terminus: Open Default shell in Tab (View)”. It will be useful for you to make this tab another window so you can see your code in the other Sublime window.
+3. Go to the terminus and type `ssh udp@fargo.berkeley.edu` to log in. Enter your password.
+4. Run tmux by typing `tmux` into the terminus to start a session (see below for info).
+
+    a. When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
+
+5. Type "R" to load R in the terminus.
+6. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
+
+*Note: Sublime works best with R files rather than Rmd.*
+
+### Helpful Commands
+* [Ctrl+d] to log out
+* [Ctrl+z] to exit R session
+
+### Tmux test
+
+1. In Sublime Terminus, type tmux to have shell inside the server. A green line will appear.
+2. Close and reopen Sublime to test
+3. ssh into tmux again and a new session (“1”) will be created
+4. Type tmux a -t 0 to take you back to the first session. 
+5. To exit your tmux session, press [Ctrl+D].
+
+
+
 
 
 ## Setup GitHub SSH key in EML UDP Server
