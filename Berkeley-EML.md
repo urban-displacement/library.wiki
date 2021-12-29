@@ -6,6 +6,7 @@ The UDP workflow uses both the server (for storing data) and GitHub (for storing
 ### Steps: 
 1. **Make a personal account** - Complete this [form](https://eml.berkeley.edu/account) to request a personal EML account.
 2. **Generate a SSH public/private key pair (from Rowilma, rowilma@econ.berkeley.edu)** - Follow the instructions below to create your SSH key, then email it to Rowilma so that she can add your access to the UDP account. 
+    
     a. Enter the following commands in the terminal and follow the prompts:
     ```
     <probit.rowilma>~% ssh-keygen -t rsa
