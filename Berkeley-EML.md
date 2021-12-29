@@ -121,5 +121,15 @@ Your code for reading a file will now look something like this: `read_rds(here::
 ## Accessing data
 The `udp` server holds all the raw data. After getting access you should be able to pull the data from `@udp` within your personal account. When you are done, `rsync` any new data back to the `udp/data/projects/<project name>` directory. 
 
+## Transferring files between your local machine and the server
+1. Transfer files from your local machine to the server:
+
+    a. In the terminal, type: scp [local filepath/filename.ext] udp@quesnay.berkeley.edu:[remote filepath/filename.ext]
+    b. Or you can navigate to the folder the file is located in (on your local machine) and you can just type the filename (and ignore the local file path)
+
+2. Transfer files from your server to your local machine:
+
+    a. scp udp@quesnay.berkeley.edu:[remote filepath/filename.ext] [local filepath/filename.ext]
+
 ### `rsync`
 ...Tim will fill this in soon
