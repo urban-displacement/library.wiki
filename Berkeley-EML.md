@@ -125,6 +125,7 @@ The `udp` server holds all the raw data. After getting access you should be able
 1. Transfer files from your local machine to the server:
 
     a. In the terminal, type: scp [local filepath/filename.ext] udp@quesnay.berkeley.edu:[remote filepath/filename.ext]
+
     b. Or you can navigate to the folder the file is located in (on your local machine) and you can just type the filename (and ignore the local file path)
 
 2. Transfer files from your server to your local machine:
