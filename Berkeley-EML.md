@@ -1,5 +1,27 @@
-# Instructions for working with UDP server
-The UDP workflow uses both the server (for storing data) and GitHub (for storing code). You will need access to both and push/pull changes to both regularly.
+# UDP Workflow
+The UDP workflow uses both the server (for storing data) and GitHub (for storing code). You will need access to both and push/pull changes. Below is a workflow diagram for UDP and a step-by-step overview:
+
+![workflow image](https://docs.google.com/drawings/d/e/2PACX-1vS23cH9Zek0_WpzgHls8-N6nOzDd3Jz0o7hWaCLhgH4grRXHKiNVd8J7sEv3VtFgMSZfnnJ1407fbyH/pub?w=909&amp;h=697)
+
+1. Setup
+
+    a. Make sure you have access to both the UDP server and Github. Also, setting up Sublime Text is recommended.
+
+    b. Clone the project repository to your local machine. 
+
+    c. Create your GitHub branch.
+2. Coding
+
+    a. In your branch, work on code and write any data or output files to the server.
+
+    b. Once you're done working, push your changes to your branch.
+
+    c. Once you're done with your code files, create a pull request to merge your branch to main. Someone else will review your request before committing it.
+3. Updates
+
+    a. Keep your branch updated by pulling changes from main.
+
+    b. Occasionally, update changes to the repository to a copy on the server.
 
 ## Create an EML account 
 [UC Berkeley's Econometrics Laboratory (EML)](https://eml.berkeley.edu/) hosts the university's servers where our files are collectively stored. You should make your own account and get access to the UDP server, but alternatively you can use the collective UDP account.
