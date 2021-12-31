@@ -63,6 +63,42 @@ In  your computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` 
 ### Personal or Project Account?
 While in most cases it doesn't matter which EML account you use, there are a few instances where it matters. For instance, you will only be able to write files to the server with the UDP project account. However, it's beneficial to use your personal account when pushing/pulling to GitHub so that we can keep track of who did what (rather than all changes coming from one account).
 
+## Setup GitHub SSH key
+These are steps to set up an ssh key with the server, though you'll also want an ssh key for your local machine; you will have to repeat these steps twice. 
+*You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
+1. Go to terminal in server and generate SSH
+
+    a. Type `cd .ssh` to go into the .ssh folder
+
+    b. Type `ssh-keygen -t ed25519 -C “[your Berkeley email address]”` to generate a SSH key using your email. When it says “Enter file in which to save the key”, just hit enter. Enter passphrase that you created for the UDP server
+
+    c. Rename files. Type `mv id_ed25519 [your first name]` to rename id_ed25519 using your name. Type `mv id_ed25519.pub [your first name].pub` to rename the id_ed25519.pub file using your name.
+
+    d. Type `cat [your first name].pub` to print out the .pub SSH key. Copy the entire output
+
+2. In the server terminal, if you type `cat config`, it shows the different github accounts connected to the server
+
+3. Tell the server understand which key to use based on the user
+
+    a. Type `nano config` in the terminal to open the config file
+
+    b. Add information about your account (copy & paste from others)
+
+    c. Control-X to exit; hit Y for yes; hit enter to save file
+
+    d. If you type `cat config`, you should see your account listed
+
+4. Go to Github → Settings → SSH and GPG keys → New SSH key
+
+    a. Name it something like “UDP EML server” and paste output
+
+## Clone GitHub repo
+These are steps to clone the project repo, which you will need to do on your local machine (to work on code) and on the server (so we have a copy of the code there). When cloning the repo to the server, create a personal folder and a git subfolder that looks like this: ~udp/users/your_name/git. When cloning to your local machine, make sure you have another ssh key and clone to your folder of choice. This will allow you to use Sublime by opening files locally and running them on the server.
+
+1. Go to the repo. Click "Code", then copy the SSH key.
+2. Navigate to the folder you want the repo in. On the server you can do `cd ~udp/users/your_name/git`.
+3. Clone the repository by typing `git clone git@github.com-[your first name, as it appears in the .ssh folder]:urban-displacement/displacement-measure.git`
+
 ## Using Sublime Text
 [Sublime Text](https://www.sublimetext.com/) is a text editor allowing you to interface with the terminal. This allows us to access the UDP server via terminal without opening Jupyter in your browser. 
 
@@ -109,42 +145,6 @@ Your code for reading a file will now look something like this: `read_rds(here::
 4. Type tmux a -t 0 to take you back to the first session. 
 5. To exit your tmux session, press [Ctrl+D].
 
-## Setup GitHub SSH key
-These are steps to set up an ssh key with the server, though you'll also want an ssh key for your local machine; you will have to repeat these steps twice. 
-*You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
-1. Go to terminal in server and generate SSH
-
-    a. Type `cd .ssh` to go into the .ssh folder
-
-    b. Type `ssh-keygen -t ed25519 -C “[your Berkeley email address]”` to generate a SSH key using your email. When it says “Enter file in which to save the key”, just hit enter. Enter passphrase that you created for the UDP server
-
-    c. Rename files. Type `mv id_ed25519 [your first name]` to rename id_ed25519 using your name. Type `mv id_ed25519.pub [your first name].pub` to rename the id_ed25519.pub file using your name.
-
-    d. Type `cat [your first name].pub` to print out the .pub SSH key. Copy the entire output
-
-2. In the server terminal, if you type `cat config`, it shows the different github accounts connected to the server
-
-3. Tell the server understand which key to use based on the user
-
-    a. Type `nano config` in the terminal to open the config file
-
-    b. Add information about your account (copy & paste from others)
-
-    c. Control-X to exit; hit Y for yes; hit enter to save file
-
-    d. If you type `cat config`, you should see your account listed
-
-4. Go to Github → Settings → SSH and GPG keys → New SSH key
-
-    a. Name it something like “UDP EML server” and paste output
-
-## Clone GitHub repo
-These are steps to clone the project repo, which you will need to do on your local machine (to work on code) and on the server (so we have a copy of the code there). When cloning the repo to the server, create a personal folder and a git subfolder that looks like this: ~udp/users/your_name/git. When cloning to your local machine, make sure you have another ssh key and clone to your folder of choice. This will allow you to use Sublime by opening files locally and running them on the server.
-
-1. Go to the repo. Click "Code", then copy the SSH key.
-2. Navigate to the folder you want the repo in. On the server you can do `cd ~udp/users/your_name/git`.
-3. Clone the repository by typing `git clone git@github.com-[your first name, as it appears in the .ssh folder]:urban-displacement/displacement-measure.git`
-
 ## Create and merge a branch
 
 When working on code in the repo, you should always work on your own personal branch and then merge your changes into the main branch.
@@ -162,9 +162,6 @@ When working on code in the repo, you should always work on your own personal br
 4. `git push` (pushes changes to your branch - not the main branch - in the remote/online repository)
 5. On the GitHub repo site, it will say - in both the main branch and your branch - that you pushed changes and give the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to main.
 
-## Accessing data
-The `udp` server holds all the raw data. After getting access you should be able to pull the data from `@udp` within your personal account. When you are done, `rsync` any new data back to the `udp/data/projects/<project name>` directory. 
-
 ## Transferring files between your local machine and the server
 1. Transfer files from your local machine to the server:
 
@@ -176,5 +173,6 @@ The `udp` server holds all the raw data. After getting access you should be able
 
     a. scp udp@quesnay.berkeley.edu:[remote filepath/filename.ext] [local filepath/filename.ext]
 
-### `rsync`
+## `rsync`
+The `udp` server holds all the raw data. After getting access you should be able to pull the data from `@udp` within your personal account. When you are done, `rsync` any new data back to the `udp/data/projects/<project name>` directory. 
 ...Tim will fill this in soon
