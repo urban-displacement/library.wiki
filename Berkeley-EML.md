@@ -2,6 +2,7 @@
 The UDP workflow uses both the server (for storing data) and GitHub (for storing code). You will need access to both and push/pull changes. Below is a workflow diagram for UDP and a step-by-step overview:
 
 ![workflow image](https://docs.google.com/drawings/d/e/2PACX-1vS23cH9Zek0_WpzgHls8-N6nOzDd3Jz0o7hWaCLhgH4grRXHKiNVd8J7sEv3VtFgMSZfnnJ1407fbyH/pub?w=909&amp;h=697)
+### Steps: 
 
 1. Setup
 
@@ -25,7 +26,6 @@ The UDP workflow uses both the server (for storing data) and GitHub (for storing
 
 ## Create an EML account 
 [UC Berkeley's Econometrics Laboratory (EML)](https://eml.berkeley.edu/) hosts the university's servers where our files are collectively stored. You should make your own account and get access to the UDP server, but alternatively you can use the collective UDP account.
-### Steps: 
 1. **Make a personal account** - Complete this [form](https://eml.berkeley.edu/account) to request a personal EML account.
 2. **Generate a SSH public/private key pair (from Rowilma, rowilma@econ.berkeley.edu)** - Follow the instructions below to create your SSH key, then email it to Rowilma so that she can add your access to the UDP account. 
     
@@ -109,11 +109,9 @@ Your code for reading a file will now look something like this: `read_rds(here::
 4. Type tmux a -t 0 to take you back to the first session. 
 5. To exit your tmux session, press [Ctrl+D].
 
-
-
-
-
-## Setup GitHub SSH key in EML UDP Server
+## Setup GitHub SSH key
+These are steps to set up an ssh key with the server, though you'll also want an ssh key for your local machine; you will have to repeat these steps twice. 
+*You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
 1. Go to terminal in server and generate SSH
 
     a. Type `cd .ssh` to go into the .ssh folder
@@ -139,6 +137,30 @@ Your code for reading a file will now look something like this: `read_rds(here::
 4. Go to Github → Settings → SSH and GPG keys → New SSH key
 
     a. Name it something like “UDP EML server” and paste output
+
+## Clone GitHub repo
+These are steps to clone the project repo, which you will need to do on your local machine (to work on code) and on the server (so we have a copy of the code there). When cloning the repo to the server, create a personal folder and a git subfolder that looks like this: ~udp/users/your_name/git. When cloning to your local machine, make sure you have another ssh key and clone to your folder of choice. This will allow you to use Sublime by opening files locally and running them on the server.
+
+1. Go to the repo. Click "Code", then copy the SSH key.
+2. Navigate to the folder you want the repo in. On the server you can do `cd ~udp/users/your_name/git`.
+3. Clone the repository by typing `git clone git@github.com-[your first name, as it appears in the .ssh folder]:urban-displacement/displacement-measure.git`
+
+## Create and merge a branch
+
+When working on code in the repo, you should always work on your own personal branch and then merge your changes into the main branch.
+
+### Create a new branch:
+1. `git branch` (this prints the branch you’re on; make sure you’re on the main branch and if not switch using `git checkout`)
+2. `git pull` (pulls from main branch to keep you up to date)
+3. `git checkout -b your_name` (creates new branch called `your_name` and switches to this branch)
+4. You can now edit and create files in your branch.
+
+### Commit and merge your branch
+1. `git checkout your_branch` (switches to your branch)
+2. `git add .` (adds everything new -- in this case, my new file -- to current branch). You can always do `git status` to check the status of what’s been added.
+3. `git commit -m "some message about your changes"` (commits changes to your branch)
+4. `git push` (pushes changes to your branch - not the main branch - in the remote/online repository)
+5. On the GitHub repo site, it will say - in both the main branch and your branch - that you pushed changes and give the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to main.
 
 ## Accessing data
 The `udp` server holds all the raw data. After getting access you should be able to pull the data from `@udp` within your personal account. When you are done, `rsync` any new data back to the `udp/data/projects/<project name>` directory. 
