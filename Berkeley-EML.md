@@ -148,7 +148,7 @@ Your code for reading a file will now look something like this: `read_rds(here::
 
 When working on code in the repo, you should always work on your own personal branch and then merge your changes into the main branch.
 
-### Create a new branch:
+### Create a new branch
 1. `git branch` (this prints the branch you’re on; make sure you’re on the main branch and if not switch using `git checkout`)
 2. `git pull` (pulls from main branch to keep you up to date)
 3. `git checkout -b your_name` (creates new branch called `your_name` and switches to this branch)
