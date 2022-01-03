@@ -107,20 +107,10 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
 
 ### Sublime Workflow
 
-1. If you haven't already, in Sublime Text, install the Sublime packages SendCode and Terminus.
-
-    a. Enter [Ctrl+Shift+P] to open the command palette and type “Package Control: Install Package.”
-
-    b. Type "SendCode" and "Terminus" to download them separately.
-
-    c. Select Terminus using the command “SendCode: Choose Program” in command palette.
-
+1. If you haven't already, in Sublime Text, install the Sublime packages SendCode and Terminus. First Enter [Ctrl+Shift+P] to open the command palette and type “Package Control: Install Package.” Type "SendCode" and "Terminus" to download them separately. Last, select Terminus using the command “SendCode: Choose Program” in command palette.
 2. To use the Sublime terminal through Terminus, enter [Ctrl+Shift+P] to open the command palette. Select “Terminus: Open Default shell in Tab (View)”. It will be useful for you to make this tab another window so you can see your code in the other Sublime window.
 3. Go to the terminus and type `ssh udp@fargo.berkeley.edu` to log in. Enter your password.
-4. Run tmux by typing `tmux` into the terminus to start a session (see below for info).
-
-    a. When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
-
+4. Run tmux by typing `tmux` into the terminus to start a session (see below for info). When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
 5. Navigate to the UDP folder with `cd ~udp`
 6. Type "R" to load R in the terminus.
 7. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
@@ -144,7 +134,7 @@ Your code for reading a file will now look something like this: `read_rds(here::
 4. Type tmux a -t 0 to take you back to the first session. 
 5. To exit your tmux session, press [Ctrl+D].
 
-## Create and merge a branch
+## Using GitHub: Create and merge a branch
 
 When working on code in the repo, you should always work on your own personal branch and then merge your changes into the main branch.
 
@@ -162,15 +152,8 @@ When working on code in the repo, you should always work on your own personal br
 5. On the GitHub repo site, it will say - in both the main branch and your branch - that you pushed changes and give the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to main.
 
 ## Transferring files between your local machine and the server
-1. Transfer files from your local machine to the server:
-
-    a. In the terminal, type: scp [local filepath/filename.ext] udp@quesnay.berkeley.edu:[remote filepath/filename.ext]
-
-    b. Or you can navigate to the folder the file is located in (on your local machine) and you can just type the filename (and ignore the local file path)
-
-2. Transfer files from your server to your local machine:
-
-    a. scp udp@quesnay.berkeley.edu:[remote filepath/filename.ext] [local filepath/filename.ext]
+1. Transfer files from your local machine to the server: In the terminal, type: `scp [local filepath/filename.ext] udp@quesnay.berkeley.edu:[remote filepath/filename.ext]`. Or you can navigate to the folder the file is located in (on your local machine) and you can just type the filename (and ignore the local file path)
+2. Transfer files from your server to your local machine: `scp udp@quesnay.berkeley.edu:[remote filepath/filename.ext] [local filepath/filename.ext]`
 
 ## `rsync`
 The `udp` server holds all the raw data. After getting access you should be able to pull the data from `@udp` within your personal account. When you are done, `rsync` any new data back to the `udp/data/projects/<project name>` directory. 
