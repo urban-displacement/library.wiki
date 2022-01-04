@@ -5,23 +5,23 @@ The UDP workflow uses both the server (for storing data) and GitHub (for storing
 
 1. Setup
 
-    a. Make sure you have access to both the UDP server and Github. Also, setting up Sublime Text is recommended.
+    a. Make sure you have access to both the UDP server and Github. Also, setting up Sublime Text is recommended. (Instructions below)
 
-    b. Clone the project repository to your local machine. 
+    b. Clone the project repository to your local machine (and to the server if you want to: (1) use RStudio in the server, (2) run a function script, or (3) push data to GitHub in the instance of public downloads). 
 
     c. Create your GitHub branch.
 2. Coding
 
     a. In your branch, work on code and write any data or output files to the server.
 
-    b. Once you're done working, push your changes to your branch.
+    b. Once you're done working, push your changes to your branch (i.e., the remote version of your branch).
 
-    c. Once you're done with your code files, create a pull request to merge your branch to main. Someone else will review your request before committing it.
+    c. Once you're done with your code files, create a pull request to merge your branch to the main branch. Someone else will review your "pull request" before committing it.
 3. Updates
 
-    a. Keep your branch updated by pulling changes from main.
+    a. Keep your branch updated by pulling changes from the main branch (i.e., switching to the main branch, pulling from the remote version of the main branch, switching back to your branch and then merging the main branch into your branch). You should do this before working on code or committing any changes.
 
-    b. Occasionally, update changes to the repository to a copy on the server.
+    b. If you do have the repository cloned on your server (in addition to your local machine), pull changes occasionally from the remote repository.
 
 ## Create an EML account 
 [UC Berkeley's Econometrics Laboratory (EML)](https://eml.berkeley.edu/) hosts the university's servers where our files are collectively stored. You should make your own account and get access to the UDP server, but alternatively you can use the collective UDP account.
