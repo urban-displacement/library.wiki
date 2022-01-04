@@ -48,22 +48,23 @@ Please do not use a null passphrase.
     c. Please send Rowilma the id_rsa.pub so that she can add it to the project account. Please note: SSH access give you global permissions. To avoid collisions (because there are multiple users), please do your work only in your designated subdirectories. Do not read/write or mv/rm any files or directories that do not belong to you.
 
 ## How to log into the server
-Once you have access to the server, you need to know how to log in and run code using server data. There are two ways of doing this:
+Once you have access to the server, you need to know how to log in. There are two ways of doing this:
 
-### Method 1: Using Jupyter in-browser
-1. Go to https://jupyter.econ.berkeley.edu
-2. Log in with EML account. Username is either 'udp' or the beginning of your Berkeley email; password is whatever you chose as your password.
-3. To get to your personal folder, go to ‘users’. Make sure you have a folder in your personal folder called ‘git’ - if not, make one.
-4. You can launch a Notebook (e.g. Python or R Studio) by clicking 'New' and selecting a program in the dropdown. Please note that only one person can be on a notebook on the UDP account at a time, so this method is not preferred.
+### Method 1: Using Jupyter in your browser
+1. Go to https://jupyter.econ.berkeley.edu.
+2. Log into either your personal EML account or the udp project account. The username for udp account is 'udp' and the username for your personal account is the beginning of your Berkeley email (everything before the @ symbol). The password is whatever you chose as your password.
 
-### Method 2: Using the terminal
-In  your computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` to log into your EML account or `ssh udp@fargo.berkeley.edu` to log into the project account. You will have to enter your password. Besides "fargo", check out the [other EML hostnames](https://eml.berkeley.edu/ingrid) you can use; any EML hostname except for nerlove.berkeley.edu should give you access to the project account. Please see more details in the **Sublime** section.
+### Method 2: Using the terminal on your local machine
+In  your local computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` to log into your personal EML account or `ssh udp@fargo.berkeley.edu` to log into the udp project account. You will have to enter your password. Besides "fargo", check out the [other EML hostnames](https://eml.berkeley.edu/ingrid) you can use; any EML hostname except for nerlove.berkeley.edu should give you access to the project account. If you're using Sublime Text, you can log into the server through the terminal panel, which _is_ the terminal for your local computer, just in a slightly different format.
 
 ### Personal or Project Account?
 While in most cases it doesn't matter which EML account you use, there are a few instances where it matters. For instance, you will only be able to write files to the server with the UDP project account. However, it's beneficial to use your personal account when pushing/pulling to GitHub so that we can keep track of who did what (rather than all changes coming from one account).
 
+### Make sure you're working in your own personal folder within the server
+If you're working within the udp project account, navigate into the ‘users’ folder. Make sure you have a folder in your personal folder called ‘git’ - if not, make one. You should clone all Git repositories into this folder. If you logged in using Jupyter in your browser, you can do this either by clicking through the different folders manually or by selecting "New" and opening up a terminal (which operates within the server) where you can navigate folders and create new ones using the command line.
+
 ## Setup GitHub SSH key
-These are steps to set up an ssh key with the server, though you'll also want an ssh key for your local machine; you will have to repeat these steps twice. 
+These are steps to set up an ssh key with the server, though you'll also want an ssh key for your local machine; you will have to repeat these steps twice.
 *You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
 1. Go to terminal in server and generate SSH
 
@@ -98,8 +99,13 @@ These are steps to clone the project repo, which you will need to do on your loc
 2. Navigate to the folder you want the repo in. On the server you can do `cd ~udp/users/your_name/git`.
 3. Clone the repository by typing `git clone git@github.com-[your first name, as it appears in the .ssh folder]:urban-displacement/displacement-measure.git`
 
-## Using Sublime Text
-[Sublime Text](https://www.sublimetext.com/) is a text editor allowing you to interface with the terminal. This allows us to access the UDP server via terminal without opening Jupyter in your browser. 
+## How to edit and run code
+
+### **Option 1: JupyterHub**
+If you're working within JupyterHub, you can launch a Notebook (e.g. Python or RStudio) by clicking 'New' and selecting a program in the dropdown. Please note that only one person can be on a notebook on the UDP account at a time, so this method is not preferred.
+
+### **Option 2: Sublime Text** _(preferred)_
+[Sublime Text](https://www.sublimetext.com/) is a text editor allowing you to interface with the terminal of your local computer. This allows us to access the UDP server via the terminal without opening Jupyter in your browser. Sublime Text allows you to edit code that's stored on your local computer (in the Github repository you cloned earlier) and then run that code on the server, loading or exporting data that's located on the server.
 
 *Note: Sublime works best with R files rather than Rmd.*
 
@@ -110,7 +116,7 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
 1. If you haven't already, in Sublime Text, install the Sublime packages SendCode and Terminus. First Enter [Ctrl+Shift+P] to open the command palette and type “Package Control: Install Package.” Type "SendCode" and "Terminus" to download them separately. Last, select Terminus using the command “SendCode: Choose Program” in command palette.
 2. To use the Sublime terminal through Terminus, enter [Ctrl+Shift+P] to open the command palette. Select “Terminus: Open Default shell in Tab (View)”. It will be useful for you to make this tab another window so you can see your code in the other Sublime window.
 3. Go to the terminus and type `ssh udp@fargo.berkeley.edu` to log in. Enter your password.
-4. Run tmux by typing `tmux` into the terminus to start a session (see below for info). When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
+4. Run tmux by typing `tmux` into the terminus to start a session (see below for more info). When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
 5. Navigate to the UDP folder with `cd ~udp`
 6. Type "R" to load R in the terminus.
 7. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
@@ -139,17 +145,17 @@ Your code for reading a file will now look something like this: `read_rds(here::
 When working on code in the repo, you should always work on your own personal branch and then merge your changes into the main branch.
 
 ### Create a new branch
-1. `git branch` (this prints the branch you’re on; make sure you’re on the main branch and if not switch using `git checkout`)
-2. `git pull` (pulls from main branch to keep you up to date)
-3. `git checkout -b your_name` (creates new branch called `your_name` and switches to this branch)
+1. `git branch` (this prints the branch you’re on; make sure you’re on the main branch and if not, switch using `git checkout main`)
+2. `git pull` (pulls from remote version of main branch to keep your local version of the main branch up to date)
+3. `git checkout -b [your_name]` (creates new branch called `[your_name]` and switches to this branch)
 4. You can now edit and create files in your branch.
 
 ### Commit and merge your branch
-1. `git checkout your_branch` (switches to your branch)
+1. `git branch` (this prints the branch you're on; make sure you’re on your branch and if not, switch using `git checkout [your_name]`)
 2. `git add .` (adds everything new -- in this case, my new file -- to current branch). You can always do `git status` to check the status of what’s been added.
-3. `git commit -m "some message about your changes"` (commits changes to your branch)
-4. `git push` (pushes changes to your branch - not the main branch - in the remote/online repository)
-5. On the GitHub repo site, it will say - in both the main branch and your branch - that you pushed changes and give the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to main.
+3. `git commit -m "[some message about your changes]"` (commits changes to your branch)
+4. `git push` (pushes changes to the remote version of your branch - _not the main branch_)
+5. In the remote GitHub repository (the one you can access through your browser), it will say - in both the main branch and your branch - that you pushed changes and provide the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to the main branch.
 
 ## Transferring files between your local machine and the server
 1. Transfer files from your local machine to the server: In the terminal, type: `scp [local filepath/filename.ext] udp@quesnay.berkeley.edu:[remote filepath/filename.ext]`. Or you can navigate to the folder the file is located in (on your local machine) and you can just type the filename (and ignore the local file path)
