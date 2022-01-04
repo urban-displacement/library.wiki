@@ -24,7 +24,7 @@ The UDP workflow uses both the server (for storing data) and GitHub (for storing
     b. If you do have the repository cloned on your server (in addition to your local machine), pull changes occasionally from the remote repository.
 
 ## Create an EML account 
-[UC Berkeley's Econometrics Laboratory (EML)](https://eml.berkeley.edu/) hosts the university's servers where our files are collectively stored. You should make your own account and get access to the UDP server, but alternatively you can use the collective UDP account.
+[UC Berkeley's Econometrics Laboratory (EML)](https://eml.berkeley.edu/) hosts the university's servers where our files are collectively stored. You should make your own account and get access to the UDP server.
 1. **Make a personal account** - Complete this [form](https://eml.berkeley.edu/account) to request a personal EML account.
 2. **Generate a SSH public/private key pair (from Rowilma, rowilma@econ.berkeley.edu)** - Follow the instructions below to create your SSH key, then email it to Rowilma so that she can add your access to the UDP account. 
     
