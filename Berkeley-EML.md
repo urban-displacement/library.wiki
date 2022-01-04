@@ -50,11 +50,11 @@ Please do not use a null passphrase.
 ## How to log into the server
 Once you have access to the server, you need to know how to log in. There are two ways of doing this:
 
-### Method 1: Using Jupyter in your browser
+### Option 1: Using Jupyter in your browser
 1. Go to https://jupyter.econ.berkeley.edu.
 2. Log into either your personal EML account or the udp project account. The username for udp account is 'udp' and the username for your personal account is the beginning of your Berkeley email (everything before the @ symbol). The password is whatever you chose as your password.
 
-### Method 2: Using the terminal on your local machine
+### Option 2: Using the terminal on your local machine
 In  your local computer's terminal, you can type `ssh [your-name]@fargo.berkeley.edu` to log into your personal EML account or `ssh udp@fargo.berkeley.edu` to log into the udp project account. You will have to enter your password. Besides "fargo", check out the [other EML hostnames](https://eml.berkeley.edu/ingrid) you can use; any EML hostname except for nerlove.berkeley.edu should give you access to the project account. If you're using Sublime Text, you can log into the server through the terminal panel, which _is_ the terminal for your local computer, just in a slightly different format.
 
 ### Personal or Project Account?
