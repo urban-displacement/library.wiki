@@ -117,6 +117,7 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
 2. To use the Sublime terminal through Terminus, enter [Ctrl+Shift+P] to open the command palette. Select “Terminus: Open Default shell in Tab (View)”. It will be useful for you to make this tab another window so you can see your code in the other Sublime window.
 3. Go to the terminus and type `ssh udp@fargo.berkeley.edu` to log in. Enter your password.
 4. Run tmux by typing `tmux` into the terminus to start a session (see below for more info). When you start up Sublime, you should also be running tmux. If you close your computer or lose Internet, it will close your connection! This is important if you are running a lot of data overnight or are in between meetings. Use tmux to maintain your ssh connection to the terminal. You don’t have to download anything.
+  a. tmux will only show the last part of the output when you run code. To scroll, press ctrl + b and then [ and then scroll using the up and down arrows on your keyboard (not the mouse). Press q to quit scrolling.
 5. Navigate to the UDP folder with `cd ~udp`
 6. Type "R" to load R in the terminus.
 7. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
