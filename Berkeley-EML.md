@@ -157,21 +157,23 @@ When working on code in the repo, you should always work on your own personal br
 ### There are two ways to edit code on your local repo and push to the remote main branch:
 
 #### Option 1: if you want someone else to review your code before merging your branch with main:
-1. `git branch` (this prints the branch you're on; make sure you’re on your branch and if not, switch using `git checkout [your_name]`)
-2. Edit code.
-3. `git add .` (adds everything new -- in this case, my new file -- to current branch). You can always do `git status` to check the status of what’s been added.
-4. `git commit -m "[some message about your changes]"` (commits changes to your branch)
-5. `git push` (pushes changes to the remote version of your branch - _not the main branch_)
-6. In the remote GitHub repository (the one you can access through your browser), it will say - in both the main branch and your branch - that you pushed changes and provide the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to the main branch.
+1. `git branch` (this prints the branch you're on; make sure you’re first on the `main` branch and do `git pull` to make sure it's up-to-date)
+2. `git checkout [your_name]` (switch to your branch)
+3. Edit code.
+4. `git add .` (adds everything new -- in this case, my new file -- to current branch). You can always do `git status` to check the status of what’s been added.
+5. `git commit -m "[some message about your changes]"` (commits changes to your branch)
+6. `git push` (pushes changes to the remote version of your branch - _not the main branch_)
+7. In the remote GitHub repository (the one you can access through your browser), it will say - in both the main branch and your branch - that you pushed changes and provide the option to “Compare and pull request”. Click on this, name your pull request, write a description, and select someone who you want to review your code (this will usually be Tim). Make sure the pull request is to merge your branch with the main branch. The reviewer will then review the changes and merge your branch to the main branch.
 
 #### Option 2: if you don't want someone else to review your code before merging your branch with main (*note:* this will mean that the remote version of your personal branch will not be up-to-date unless you also push changes to it directly from your local personal branch):
-1. `git branch` (this prints the branch you're on; make sure you’re on your branch and if not, switch using `git checkout [your_name]`)
-2. Edit code.
-3. `git checkout main` (this switches to the main branch)
-4. `git merge [your name]` (this merges the changes to your branch into the main branch, making the main branch up to date with your changes)
-5. `git add .` (adds changes)
-6. `git commit -m [message]` (commits changes)
-7. `git push` (pushes from local main branch to remote main branch)
+1. `git branch` (this prints the branch you're on; make sure you’re first on the `main` branch and do `git pull` to make sure it's up-to-date)
+2. `git checkout [your_name]` (switch to your branch)
+3. Edit code.
+4. `git checkout main` (this switches to the main branch)
+5. `git merge [your name]` (this merges the changes to your branch into the main branch, making the main branch up to date with your changes)
+6. `git add .` (adds changes)
+7. `git commit -m [message]` (commits changes)
+8. `git push` (pushes from local main branch to remote main branch)
 
 ## Transferring files between your local machine and the server
 1. Transfer files from your local machine to the server: In the terminal, type: `scp [local filepath/filename.ext] udp@quesnay.berkeley.edu:[remote filepath/filename.ext]`. Or you can navigate to the folder the file is located in (on your local machine) and you can just type the filename (and ignore the local file path)
