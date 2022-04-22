@@ -10,11 +10,17 @@ We rely heavily on git and GitHub to run UDP projects. Check out these tutorials
 [Github Workflow](https://docs.github.com/en/get-started/quickstart/github-flow)
 
 # Data Curation
-
+*Do not store data on your personal laptop, this breaches several DSA's*
 ## Use `data.table` for large datasets
 When dealing with large data, such as the info group data, it is imperative to use `data.table` over `dplyr`. While `dplyr` is easier to use, `data.table` is much faster on data and cuts processing down to less than 10%. It has a C++ backend which greatly speeds up processing as well as built in ways to use multiple cores. 
 
 If you are familiar with `dplyr`, this [cheat sheet](https://atrebas.github.io/post/2019-03-03-datatable-dplyr/) is a wonderful guide to see how to translate `dplyr` operations to `data.table`. 
+
+## Moving data between Google Drive and EML
+
+### Command Line: use `gdrive`
+
+### R: use `googledrive`
 
 # Mapping
 
