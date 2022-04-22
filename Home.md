@@ -18,6 +18,8 @@ If you are familiar with `dplyr`, this [cheat sheet](https://atrebas.github.io/p
 
 ## Moving data between Google Drive and EML
 
+### Jupiter Hub Virtual Desktop
+
 ### Command Line: use `gdrive`
 
 ### R: use `googledrive`
