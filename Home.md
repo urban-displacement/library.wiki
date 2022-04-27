@@ -9,6 +9,23 @@ We rely heavily on git and GitHub to run UDP projects. Check out these tutorials
 
 [Github Workflow](https://docs.github.com/en/get-started/quickstart/github-flow)
 
+# Path protocol
+
+## On EML
+
+### Github
+
+`~/git/github-org-name/repo/...`
+
+example: `~/git/urban-displacement/displacement-measure-ca/`
+
+### Data
+
+`~/data/github-org-name/repo/...`
+
+example: `~/data/evictions-study/paper_nlp/`
+
+
 # Data Curation
 *Do not store data on your personal laptop, this breaches several DSA's*
 ## Use `data.table` for large datasets
