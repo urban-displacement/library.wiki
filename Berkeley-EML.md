@@ -1,7 +1,7 @@
 ## UDP Workflow
 The UDP workflow uses both the server (for storing data) and GitHub (for storing code). You will need access to both and push/pull changes. Below is a workflow diagram for UDP and a step-by-step overview:
 
-![workflow image](https://docs.google.com/drawings/d/e/2PACX-1vS23cH9Zek0_WpzgHls8-N6nOzDd3Jz0o7hWaCLhgH4grRXHKiNVd8J7sEv3VtFgMSZfnnJ1407fbyH/pub?w=909&h=697)
+![workflow image](https://github.com/urban-displacement/UDP-template/blob/main/docs/EML_server_flowchart.PNG)
 
 1. Setup
 
