@@ -3,8 +3,6 @@ Below is a diagram that explains:
 * how/where code should be written and run
 * how/where Github repositories should be cloned and updated
 
-
-
 ![workflow image](https://github.com/urban-displacement/UDP-template/blob/main/docs/EML_server_flowchart.PNG)
 
 ## Setup
