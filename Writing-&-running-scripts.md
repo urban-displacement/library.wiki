@@ -19,3 +19,11 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
 5. Navigate to the UDP folder with `cd ~udp`
 6. Type "R" to load R in the terminus.
 7. Highlight code in Sublime then use [Ctrl+Enter] to execute a command into Terminus.
+
+### Tmux test
+
+1. In Sublime Terminus, type tmux to have shell inside the server. A green line will appear.
+2. Close and reopen Sublime to test
+3. ssh into tmux again and a new session (“1”) will be created
+4. Type tmux a -t 0 to take you back to the first session. 
+5. To exit your tmux session, press [Ctrl+D].
