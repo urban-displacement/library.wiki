@@ -1,3 +1,7 @@
+[How to use git and Github](https://swcarpentry.github.io/git-novice/)
+
+[Github Workflow](https://docs.github.com/en/get-started/quickstart/github-flow)
+
 ## How to clone a GitHub repo
 
 These are steps to clone the project repo, which you will need to do on your local machine (to work on code) and on the server (so we have a copy of the code there). When cloning the repo to the server, create a personal folder and a git subfolder that looks like this: ~udp/users/your_name/git. When cloning to your local machine, make sure you have another ssh key and clone to your folder of choice. This will allow you to use Sublime by opening files locally and running them on the server.
