@@ -1,6 +1,20 @@
 1. Use EML as much as possible
 2. File path protocol is paramount to successfully working on these projects. 
 
+## On EML
+
+### Github
+
+`~/git/github-org-name/repo/...`
+
+example: `~/git/urban-displacement/displacement-measure-ca/`
+
+### Data
+
+`~/data/github-org-name/repo/...`
+
+example: `~/data/evictions-study/paper_nlp/`
+
 There are two primary file paths both in EML and `Google Drive/udpdata`
 
 ### 1. Raw files
