@@ -7,11 +7,11 @@ Below is a diagram that explains:
 
 ## Setup
 
-    a. Make sure you have access to the UDP EML server and also set up a personal EML account (see `EML server setup & access` page). Make sure you have at least 500 GB of storage on your personal EML account
+1. Make sure you have access to the UDP EML server and also set up a personal EML account (see `EML server setup & access` page). Make sure you have at least 500 GB of storage on your personal EML account
 
-    b. Clone the Github repository on your local machine and personal EML account (inside a directory you create: `git/urban-displacement`)
+2. Clone the Github repository on your local machine and personal EML account (inside a directory you create: `git/urban-displacement`)
     
-    c. Set up Sublime Text on your local computer (see `Writing & running scripts` page)
+3. Set up Sublime Text on your local computer (see `Writing & running scripts` page)
 
 ## Data
 
