@@ -41,3 +41,35 @@ While in most cases it doesn't matter which EML account you use, there are a few
 
 ### Make sure you're working in your own personal folder within the server
 If you're working within the udp project account, navigate into the ‘users’ folder. Make sure you have a folder in your personal folder called ‘git’ - if not, make one. You should clone all Git repositories into this folder. If you logged in using Jupyter in your browser, you can do this either by clicking through the different folders manually or by selecting "New" and opening up a terminal (which operates within the server) where you can navigate folders and create new ones using the command line.
+
+## Setup GitHub SSH key
+
+These are steps to set up an ssh key with the server, though you'll also want an ssh key for your local machine; you will have to repeat these steps twice.
+
+*You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
+
+1. Go to the terminal in the server and generate an SSH key
+
+    a. Type `cd .ssh` to go into the .ssh folder
+
+    b. Type `ssh-keygen -t ed25519 -C “[your Berkeley email address]”` to generate a SSH key using your email. When it says “Enter file in which to save the key”, just hit enter. Enter passphrase that you created for the UDP server
+
+    c. Rename files. Type `mv id_ed25519 [your first name]` to rename id_ed25519 using your name. Type `mv id_ed25519.pub [your first name].pub` to rename the id_ed25519.pub file using your name.
+
+    d. Type `cat [your first name].pub` to print out the .pub SSH key. Copy the entire output
+
+2. In the server terminal, if you type `cat config`, it shows the different github accounts connected to the server
+
+3. Tell the server understand which key to use based on the user
+
+    a. Type `nano config` in the terminal to open the config file
+
+    b. Add information about your account (copy & paste from others)
+
+    c. Control-X to exit; hit Y for yes; hit enter to save file
+
+    d. If you type `cat config`, you should see your account listed
+
+4. Go to Github → Settings → SSH and GPG keys → New SSH key
+
+    a. Name it something like “UDP EML server” and paste output
