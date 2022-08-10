@@ -47,7 +47,7 @@ If you're working within the udp project account, make sure you create a persona
 
 ## 3. Set up a GitHub SSH key
 
-Follow these steps on both your local machine and your personal EML server to set up an ssh key that allows you to push and pull from Github.
+Follow these steps on both your local machine and your personal EML server to set up an ssh key that allows you to push and pull from Github. See [this website](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh) for more information about SSH keys.
 
 *You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
 
