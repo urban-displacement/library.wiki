@@ -5,14 +5,18 @@
 1. **Make a personal account** - Complete this [form](https://eml.berkeley.edu/account) to request a personal EML account.
 2. **Generate a SSH public/private key pair** - Follow the instructions below to create your SSH key, then email it to Rowilma del Castillo (rowilma@econ.berkeley.edu) so she can add your access to the UDP account. 
     
-    a. Enter the following commands in the terminal and follow the prompts:
+    a. Enter the following command in the terminal:
+
+    `ssh-keygen -t rsa`
+
+    and follow the prompts:
+
     ```
-    <probit.rowilma>~% ssh-keygen -t rsa
     Generating public/private rsa key pair.
     Enter file in which to save the key
     (/srv/accounts/staff/rowilma/.ssh/id_rsa):      <- just hit return for the default
-    Enter passphrase (empty for no passphrase):
-    Enter same passphrase again:
+    Enter passphrase (empty for no passphrase):     <- enter your passphrase
+    Enter same passphrase again:                    <- enter your passphrase
     Your identification has been saved in
     /srv/accounts/staff/rowilma/.ssh/id_rsa.
     Your public key has been saved in
