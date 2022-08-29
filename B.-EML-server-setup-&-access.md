@@ -49,9 +49,15 @@ In general, you should use your personal EML account, not the udp EML account. H
 ### Create your own personal folder within the udp EML server
 If you're working within the udp project account, make sure you create a personal folder within the ‘users’ folder. In this folder (whose name should be your first and last name), create a subfolder called `git` and then another inside `git` called either `urban-displacement` (so `[your_name]/git/urban-displacement`) or `evictions-study` (if you're working on evictions). You should clone all git repositories into this folder. You can create new directories by either using the command line or manually navigating to the parent directory in Jupyter and selecting `New` -> `Folder`.
 
-## 3. Set up a GitHub SSH key
+## 3. Set up a GitHub SSH key on your personal EML account
 
-Follow these steps on both your local machine and your personal EML server to set up an ssh key that allows you to push and pull from Github. See [this website](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh) for more information about SSH keys.
+Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) under the `Linux` tab at the top of the page. 
+
+## 4. UDP's EML account GitHub access setup
+
+You'll likely won't need to access GitHub on the UDP account, but if you do, contact Tim to help you set that up. 
+
+<!--- Follow these steps on both your local machine and your personal EML server to set up an ssh key that allows you to push and pull from Github. See [this website](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh) for more information about SSH keys.
 
 *You may find these [terminal commands](https://towardsdatascience.com/17-terminal-commands-every-programmer-should-know-4fc4f4a5e20e) and [git commands](https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/) helpful.*
 
@@ -79,4 +85,4 @@ Follow these steps on both your local machine and your personal EML server to se
 
 4. Go to `Github → Settings → SSH and GPG keys → New SSH key`
 
-    a. Name it something like “UDP EML server” and paste output
+    a. Name it something like “UDP EML server” and paste output --->
