@@ -29,6 +29,9 @@
 * [presentation](https://docs.google.com/presentation/d/1Z-0oWe80K6tEQdlbWTExn05bvJtk7AS0juz3QTFhk9Q/edit?usp=sharing) (Patty Frontiera, D-Lab)
 * [other presentation](https://drive.google.com/file/d/1_ECa2OvCIezYh5eTsrGJGrevif9e88NN/view) (Carl Boe, demography)
 
+## RStudio
+* [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
+
 ## R shiny
 * [Alex's power point](https://docs.google.com/presentation/d/1IwEjtDLuDRzDpJlhmhZTeon9ERqq-WaCDZ83fqmO08Y/edit?ts=60e4c903#slide=id.p)
 
