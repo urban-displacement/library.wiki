@@ -51,7 +51,22 @@ If you're working within the udp project account, make sure you create a persona
 
 ## 3. Set up a GitHub SSH key on your personal EML account
 
-Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) under the `Linux` tab at the top of the page. 
+### Generate SSH Key
+Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) under the `Linux` tab at the top of the page to generate an ssh key in your account. You will need to log onto your EML account either through a shell window (PC) or terminal (Mac) (`ssh [username]@fargo.berkeley.edu) or through a terminal in Jupyter Lab. 
+
+### Copy SSH key to GitHub
+Once you've created your ssh key in your personal account, follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to copy them to GitHub online. 
+
+### Test your key by cloning a repository
+After setting up your SSH key, notify Tim or Julia and they will grant you access to your first repository. Then, you will want to navigate to your home directory (`cd ~`) and create a git directory and an organization directory. By creating these directories, you will be able to use the code scripts without changing paths inside the scripts. This helps us make reproducible code. 
+
+1. Navigate to your home directory: `cd ~`
+2. In your home directory, use the `mkdir` command to create a directory: `mkdir ~/git`. Type `ls ~` to confirm that your `git` directory is in your home folder. 
+3. Next, create an organization directory within your `git` directory: `mkdir ~/git/evictions-study`. Confirm the directory was created by looking at the parent directory `ls ~/git`.
+4. Now, you want to clone a repository. Go to the GitHub repository that Tim or Julia granted you access to and retrieve the clone url by clicking on the green "code" button above the folders on the Github repo. 
+5. Go back into your terminal, navigate to the git organization (`cd ~/git/evictions-study`) and then clone the repo within that directory: `git clone [clone url]` (e.g., `git clone git@github.com:evictions-study/missouri.git`). 
+
+If you see a series of download prompts, then you have successfully cloned the repo. Double check that the cloned repo is in your account by typing `ls ~/git/evictions-study`.
 
 ## 4. UDP's EML account GitHub access setup
 
