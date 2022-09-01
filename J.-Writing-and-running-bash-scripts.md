@@ -1,3 +1,5 @@
+_Read about the EML cluster [here](https://eml.berkeley.edu/cluster)._
+
 # What is a bash script and why would you ever use one?
 
 From Wikipedia: 
