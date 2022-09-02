@@ -53,3 +53,7 @@
 
 ## Web scraping
 * [Scraping data in R](https://www.scrapingdog.com/blog/web-scraping-r)
+
+## [List of FIPS codes](https://transition.fcc.gov/oet/info/maps/census/fips/fips.txt#:~:text=FIPS%20codes%20are%20numbers%20which,to%20which%20the%20county%20belongs)
+
+## [Understanding census GEOIDs](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html)
