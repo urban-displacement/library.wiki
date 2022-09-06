@@ -34,7 +34,7 @@ Once you have access to the server, you need to know how to log in. There are tw
 ### Option 1: Using Jupyter in your browser
 Choose Option 1 if you want to browse or create directories/files or run code using RStudio.
 1. Go to https://jupyter.econ.berkeley.edu.
-2. Log into either your personal EML account or the udp project account. The username for udp account is 'udp' and the username for your personal account is the beginning of your Berkeley email (everything before the @ symbol). The password is whatever you chose as your password. Under `Batch script options`, type `-w [hostname]` (e.g., `-w quesnay`).
+2. Log into either your personal EML account or the udp project account. The username for udp account is 'udp' and the username for your personal account is the beginning of your Berkeley email (everything before the @ symbol). The password is whatever you chose as your password. Under `Batch script options`, select the host you want by typing `-w [hostname]` (e.g., `-w quesnay`).
 
 ### Option 2: Using the terminal on your local machine
 Choose Option 2 if you want to navigate the server without opening Jupyter, or if you're running code that exists on your local machine.
