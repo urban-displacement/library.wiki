@@ -47,7 +47,7 @@ Try to choose a host on the server that has enough total RAM and free memory so 
 In general, you should use your personal EML account, not the udp EML account. However, there may be some cases in which it's necessary to use the udp account (for example, if you need to run code that loads a data file too large to be stored on your personal account). There will likely be files that are stored on both your personal EML account and the udp account; however, the filepaths should be identical in both to avoid needing to change filepaths in scripts. See [Filepath protocol](https://github.com/urban-displacement/UDP-template/wiki/7.-Filepath-protocol) for more information.
 
 ### Create your own personal folder within the udp EML server
-If you're working within the udp project account, make sure you create a personal folder within the ‘users’ folder. In this folder (whose name should be your first and last name), create a subfolder called `git` and then another inside `git` called either `urban-displacement` (so `[your_name]/git/urban-displacement`) or `evictions-study` (if you're working on evictions). You should clone all git repositories into this folder. You can create new directories by either using the command line or manually navigating to the parent directory in Jupyter and selecting `New` -> `Folder`.
+If you're working within the udp project account, make sure you create a personal folder within the ‘users’ folder. In this folder (whose name should be your first and last name), create a subfolder called `git` and then another inside `git` called either `urban-displacement` (so `[your_name]/git/urban-displacement`) or `evictionresearch` (if you're working on evictions). You should clone all git repositories into this folder. You can create new directories by either using the command line or manually navigating to the parent directory in Jupyter and selecting `New` -> `Folder`.
 
 ## 3. Set up a GitHub SSH key on your personal EML account
 
@@ -64,9 +64,9 @@ After setting up your SSH key, notify Tim or Julia and they will grant you acces
 2. In your home directory, use the `mkdir` command to create a directory: `mkdir ~/git`. Type `ls ~` to confirm that your `git` directory is in your home folder. 
 3. Next, create an organization directory within your `git` directory: `mkdir ~/git/evictions-study`. Confirm the directory was created by looking at the parent directory `ls ~/git`.
 4. Now, you want to clone a repository. Go to the GitHub repository that Tim or Julia granted you access to and retrieve the clone url by clicking on the green "code" button above the folders on the Github repo. 
-5. Go back into your terminal, navigate to the git organization (`cd ~/git/evictions-study`) and then clone the repo within that directory: `git clone [clone url]` (e.g., `git clone git@github.com:evictions-study/missouri.git`). 
+5. Go back into your terminal, navigate to the git organization (`cd ~/git/evictionresearch`) and then clone the repo within that directory: `git clone [clone url]` (e.g., `git clone git@github.com:evictionresearch/missouri.git`). 
 
-If you see a series of download prompts, then you have successfully cloned the repo. Double check that the cloned repo is in your account by typing `ls ~/git/evictions-study`.
+If you see a series of download prompts, then you have successfully cloned the repo. Double check that the cloned repo is in your account by typing `ls ~/git/evictionresearch`.
 
 ## 4. UDP's EML account GitHub access setup
 
