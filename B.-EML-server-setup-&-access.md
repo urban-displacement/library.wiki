@@ -62,7 +62,7 @@ After setting up your SSH key, notify Tim or Julia and they will grant you acces
 
 1. Navigate to your home directory: `cd ~`
 2. In your home directory, use the `mkdir` command to create a directory: `mkdir ~/git`. Type `ls ~` to confirm that your `git` directory is in your home folder. 
-3. Next, create an organization directory within your `git` directory: `mkdir ~/git/evictions-study`. Confirm the directory was created by looking at the parent directory `ls ~/git`.
+3. Next, create an organization directory within your `git` directory: `mkdir ~/git/evictionresearch`. Confirm the directory was created by looking at the parent directory `ls ~/git`.
 4. Now, you want to clone a repository. Go to the GitHub repository that Tim or Julia granted you access to and retrieve the clone url by clicking on the green "code" button above the folders on the Github repo. 
 5. Go back into your terminal, navigate to the git organization (`cd ~/git/evictionresearch`) and then clone the repo within that directory: `git clone [clone url]` (e.g., `git clone git@github.com:evictionresearch/missouri.git`). 
 
