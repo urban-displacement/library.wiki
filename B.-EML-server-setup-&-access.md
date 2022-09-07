@@ -55,7 +55,14 @@ If you're working within the udp project account, make sure you create a persona
 Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) under the `Linux` tab at the top of the page to generate an ssh key in your account. You will need to log onto your EML account either through a shell window (PC) or terminal (Mac) (`ssh [username]@fargo.berkeley.edu) or through a terminal in Jupyter Lab. 
 
 ### Copy SSH key to GitHub
-Once you've created your ssh key in your personal account, follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to copy them to GitHub online. 
+Once you've created your ssh key in your personal account, follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to copy them to GitHub online.
+
+Navigate to your `.ssh` folder in the server. Type `cat config` to print the contents of the `config` file. If the file is blank, type `nano config` and copy this text into the file, then save it:
+
+`Host *
+  AddKeysToAgent yes
+  IgnoreUnknown UseKeychain
+  IdentityFile ~/.ssh/id_ed25519`
 
 ### Test your key by cloning a repository
 After setting up your SSH key, notify Tim or Julia and they will grant you access to your first repository. Then, you will want to navigate to your home directory (`cd ~`) and create a git directory and an organization directory. By creating these directories, you will be able to use the code scripts without changing paths inside the scripts. This helps us make reproducible code. 
