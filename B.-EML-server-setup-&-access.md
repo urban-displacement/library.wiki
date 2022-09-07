@@ -59,10 +59,12 @@ Once you've created your ssh key in your personal account, follow [these instruc
 
 Navigate to your `.ssh` folder in the server. Type `cat config` to print the contents of the `config` file. If the file is blank, type `nano config` and copy this text into the file, then save it:
 
-`Host *
+```
+Host *
   AddKeysToAgent yes
   IgnoreUnknown UseKeychain
-  IdentityFile ~/.ssh/id_ed25519`
+  IdentityFile ~/.ssh/id_ed25519
+```
 
 ### Test your key by cloning a repository
 After setting up your SSH key, notify Tim or Julia and they will grant you access to your first repository. Then, you will want to navigate to your home directory (`cd ~`) and create a git directory and an organization directory. By creating these directories, you will be able to use the code scripts without changing paths inside the scripts. This helps us make reproducible code. 
