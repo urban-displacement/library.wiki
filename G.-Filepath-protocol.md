@@ -8,7 +8,7 @@
 
 ## On your local machine
 - Code: `~/git/[github-org-name]/[repo-name]`
-- Data: `~/data` _(in general, you shouldn't store data on your local machine_
+- Data: `~/data` _(in general, you shouldn't store data on your local machine)_
 
 ***
 
