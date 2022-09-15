@@ -5,7 +5,7 @@
 * [Unix training](https://swcarpentry.github.io/shell-novice/)
 
 ## Python and R  
-* [Pandas (Python) functions and R equivalents]
+* [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
 
 ## Private Use Microdata Series (PUMS)
