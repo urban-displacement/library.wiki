@@ -4,6 +4,10 @@
 ## Unix
 * [Unix training](https://swcarpentry.github.io/shell-novice/)
 
+## Python and R  
+* [Pandas (Python) functions and R equivalents]
+
+
 ## Private Use Microdata Series (PUMS)
 * Read [Chapter 9](https://walker-data.com/tidycensus/articles/pums-data.html)
 
