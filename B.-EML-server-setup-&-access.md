@@ -52,7 +52,7 @@ If you're working within the udp project account, make sure you create a persona
 ## 3. Set up a GitHub SSH key on your personal EML account
 
 ### Generate SSH Key
-Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) under the `Linux` tab at the top of the page to generate an ssh key in your account. You will need to log onto your EML account either through a shell window (PC) or terminal (Mac) (`ssh [username]@fargo.berkeley.edu) or through a terminal in Jupyter Lab. 
+Follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) under the `Linux` tab at the top of the page to generate an ssh key in your account. You will need to log onto your EML account either through a shell window (PC) or terminal (Mac) (`ssh [username]@fargo.berkeley.edu`) or through a terminal in Jupyter Lab. 
 
 ### Copy SSH key to GitHub
 Once you've created your ssh key in your personal account, follow [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to copy them to GitHub online.
