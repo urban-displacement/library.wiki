@@ -7,6 +7,8 @@
 ## Python and R  
 * [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
+## Encrypting HTML webpages
+* [staticrypt instructions](https://github.com/robinmoisson/staticrypt)
 
 ## Private Use Microdata Series (PUMS)
 * Read [Chapter 9](https://walker-data.com/tidycensus/articles/pums-data.html)
