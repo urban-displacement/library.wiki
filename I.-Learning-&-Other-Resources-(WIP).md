@@ -21,6 +21,11 @@
 * [Github repo](https://github.com/walkerke/umich-workshop) (need [API key](https://api.census.gov/data/key_signup.html))
 * [video recording](https://www.youtube.com/channel/UCCInmWMz0NVF9tA7-uCfUDg)
 * Kyle Walker's [book](https://walker-data.com/census-r/index.html)
+* To look at 2019 ACS variables:
+```
+vars <- load_variables(2019, "acs5")
+View(vars)
+```
 
 ## Spatial analysis of Census data in R (`tigris`)
 * [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
