@@ -7,6 +7,7 @@
 ## Python and R  
 * [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 * [Spatial analysis in Python - SSDAN workshop](https://github.com/walkerke/umich-workshop-2023)
+    * [pygris package documentation](https://walker-data.com/pygris/)
 
 ## Encrypting HTML webpages
 * [staticrypt instructions](https://github.com/robinmoisson/staticrypt)
