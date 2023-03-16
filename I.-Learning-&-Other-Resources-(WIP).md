@@ -40,6 +40,10 @@ View(vars)
 * [resources/slides](http://ssdan.net/blog/webinar-resources-r-Mar2021)
 * [slides](http://walker-data.com/umich-workshop/microdata/slides/#1)
 
+## Census geographies
+* [List of FIPS codes](https://transition.fcc.gov/oet/info/maps/census/fips/fips.txt#:~:text=FIPS%20codes%20are%20numbers%20which,to%20which%20the%20county%20belongs)
+* [Understanding census GEOIDs](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html)
+
 ## ZTRAX data
 * [presentation](https://docs.google.com/presentation/d/1Z-0oWe80K6tEQdlbWTExn05bvJtk7AS0juz3QTFhk9Q/edit?usp=sharing) (Patty Frontiera, D-Lab)
 * [other presentation](https://drive.google.com/file/d/1_ECa2OvCIezYh5eTsrGJGrevif9e88NN/view) (Carl Boe, demography)
@@ -68,10 +72,6 @@ View(vars)
 
 ## Web scraping
 * [Scraping data in R](https://www.scrapingdog.com/blog/web-scraping-r)
-
-## [List of FIPS codes](https://transition.fcc.gov/oet/info/maps/census/fips/fips.txt#:~:text=FIPS%20codes%20are%20numbers%20which,to%20which%20the%20county%20belongs)
-
-## [Understanding census GEOIDs](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html)
 
 ## SQL
 * [W3 Schools Tutorial](https://www.w3schools.com/sql/default.asp)
