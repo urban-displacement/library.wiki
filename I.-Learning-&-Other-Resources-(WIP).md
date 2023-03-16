@@ -72,3 +72,8 @@ View(vars)
 ## [List of FIPS codes](https://transition.fcc.gov/oet/info/maps/census/fips/fips.txt#:~:text=FIPS%20codes%20are%20numbers%20which,to%20which%20the%20county%20belongs)
 
 ## [Understanding census GEOIDs](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html)
+
+## SQL
+* [W3 Schools Tutorial](https://www.w3schools.com/sql/default.asp)
+* [University of Michigan - Coursera](https://www.coursera.org/learn/intro-sql/home/module/1)
+* [IBM EdX](https://www.edx.org/course/sql-for-data-science)
