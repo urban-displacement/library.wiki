@@ -1,6 +1,31 @@
-## D-Lab workshops
+## R
 
-### Python
+### D-Lab workshops
+* [R Fundamentals](https://github.com/dlab-berkeley/R-Fundamentals)
+* [R Data Wrangling](https://github.com/dlab-berkeley/R-Data-Wrangling)
+* [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
+
+### Census data in R (`tidycensus`)
+* [Slides](http://walker-data.com/umich-workshop/census-data-in-r/slides/#1)
+* [Github repo](https://github.com/walkerke/umich-workshop) (need [API key](https://api.census.gov/data/key_signup.html))
+* [video recording](https://www.youtube.com/channel/UCCInmWMz0NVF9tA7-uCfUDg)
+* Kyle Walker's [book](https://walker-data.com/census-r/index.html)
+* To look at 2019 ACS variables:
+```
+vars <- load_variables(2019, "acs5")
+View(vars)
+```
+
+### Spatial analysis of Census data in R (`tigris`)
+* [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
+* [Github repo](https://github.com/walkerke/umich-workshop)
+* [video recording](http://ssdan.net/blog/webinar-resources-r-Mar2021)
+
+### [Web scraping in R](https://www.scrapingdog.com/blog/web-scraping-r)
+
+## Python
+
+### D-Lab workshops
 * [Python Fundamentals](https://github.com/dlab-berkeley/Python-Fundamentals)
 * [Python Data Wrangling](https://github.com/dlab-berkeley/Python-Data-Wrangling)
 * [Python data visualization](https://github.com/dlab-berkeley/Python-Data-Visualization)
@@ -11,19 +36,14 @@
    * [Part 1](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction)
    * [Part 2](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction-part-2)
 
-### R
-* [R Fundamentals](https://github.com/dlab-berkeley/R-Fundamentals)
-* [R Data Wrangling](https://github.com/dlab-berkeley/R-Data-Wrangling)
-* [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
+## Translating between Python and R  
+* [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
 ## Unix
 * [Unix training](https://swcarpentry.github.io/shell-novice/)
-
-## Translating between Python and R  
-* [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
 ## Spatial analysis in Python
 * SSDAN workshop
@@ -39,22 +59,6 @@
 
 ## ArcGIS Online tutorial
 * [D-lab slides](https://docs.google.com/presentation/d/17x_3WBIJ8fx6npfxAX_7pnb74GYRh9yt1gn6xxNwv4w/edit#slide=id.gbefa0dc4f8_0_33)
-
-## Census data in R (`tidycensus`)
-* [Slides](http://walker-data.com/umich-workshop/census-data-in-r/slides/#1)
-* [Github repo](https://github.com/walkerke/umich-workshop) (need [API key](https://api.census.gov/data/key_signup.html))
-* [video recording](https://www.youtube.com/channel/UCCInmWMz0NVF9tA7-uCfUDg)
-* Kyle Walker's [book](https://walker-data.com/census-r/index.html)
-* To look at 2019 ACS variables:
-```
-vars <- load_variables(2019, "acs5")
-View(vars)
-```
-
-## Spatial analysis of Census data in R (`tigris`)
-* [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
-* [Github repo](https://github.com/walkerke/umich-workshop)
-* [video recording](http://ssdan.net/blog/webinar-resources-r-Mar2021)
 
 ## ACS Microdata & International Census Data
 * [resources/slides](http://ssdan.net/blog/webinar-resources-r-Mar2021)
@@ -89,9 +93,6 @@ View(vars)
 ## Bayesian Additive Regression Trees (BART)
 * [bartMachine](https://arxiv.org/pdf/1312.2171.pdf)
 * [BART - workflow for spatial data](https://geobrinkmann.com/post/bart-a-bayesian-machine-learning-workflow-for-complex-spatial-data/)
-
-## Web scraping
-* [Scraping data in R](https://www.scrapingdog.com/blog/web-scraping-r)
 
 ## SQL
 * [W3 Schools Tutorial](https://www.w3schools.com/sql/default.asp)
