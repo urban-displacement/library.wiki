@@ -1,3 +1,21 @@
+## D-Lab workshops
+
+### Python
+* [Python Fundamentals](https://github.com/dlab-berkeley/Python-Fundamentals)
+* [Python Data Wrangling](https://github.com/dlab-berkeley/Python-Data-Wrangling)
+* [Python data visualization](https://github.com/dlab-berkeley/Python-Data-Visualization)
+* [Python Machine Learning](https://github.com/dlab-berkeley/Python-Machine-Learning)
+* [Python text analysis](https://github.com/dlab-berkeley/Python-Text-Analysis)
+* [Python web scraping & APIs](https://github.com/dlab-berkeley/Python-Web-Scraping)
+* Twitter text analysis in Python
+   * [Part 1](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction)
+   * [Part 2](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction-part-2)
+
+### R
+* [R Fundamentals](https://github.com/dlab-berkeley/R-Fundamentals)
+* [R Data Wrangling](https://github.com/dlab-berkeley/R-Data-Wrangling)
+* [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
+
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
@@ -80,19 +98,3 @@ View(vars)
 * [University of Michigan - Coursera](https://www.coursera.org/learn/intro-sql/home/module/1)
 * [IBM EdX](https://www.edx.org/course/sql-for-data-science)
 * [String pattern matching](https://dev.mysql.com/doc/mysql-tutorial-excerpt/5.7/en/pattern-matching.html)
-
-## D-Lab workshops
-
-### Python
-* [Python Fundamentals](https://github.com/dlab-berkeley/Python-Fundamentals)
-* [Python Data Wrangling](https://github.com/dlab-berkeley/Python-Data-Wrangling)
-* [Python data visualization](https://github.com/dlab-berkeley/Python-Data-Visualization)
-* [Python Machine Learning](https://github.com/dlab-berkeley/Python-Machine-Learning)
-* [Python text analysis](https://github.com/dlab-berkeley/Python-Text-Analysis)
-* [Python web scraping & APIs](https://github.com/dlab-berkeley/Python-Web-Scraping)
-* Twitter text analysis in Python
-   * [Part 1](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction)
-   * [Part 2](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction-part-2)
-
-### R
-* [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
