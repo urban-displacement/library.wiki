@@ -4,7 +4,7 @@
 ## Unix
 * [Unix training](https://swcarpentry.github.io/shell-novice/)
 
-## Python and R  
+## Translating between Python and R  
 * [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
 ## Spatial analysis in Python
@@ -81,8 +81,9 @@ View(vars)
 * [IBM EdX](https://www.edx.org/course/sql-for-data-science)
 * [String pattern matching](https://dev.mysql.com/doc/mysql-tutorial-excerpt/5.7/en/pattern-matching.html)
 
-[Python Fundamentals](https://github.com/dlab-berkeley/Python-Fundamentals)
-[Part 1 recording](https://berkeley.zoom.us/rec/play/_oYLXCAhBJQwIKCGSmAgFQrsioyuQvpL7VVgNabbksnlRfWFNMKNW9Q466W4imuGZxIn5wze8ke_cKr5.GZw3X85EqKmT2S6v?startTime=1660594272000)
+## D-Lab workshops
+* [Python Fundamentals](https://github.com/dlab-berkeley/Python-Fundamentals)
+   * [Part 1 recording](https://berkeley.zoom.us/rec/play/_oYLXCAhBJQwIKCGSmAgFQrsioyuQvpL7VVgNabbksnlRfWFNMKNW9Q466W4imuGZxIn5wze8ke_cKr5.GZw3X85EqKmT2S6v?startTime=1660594272000)
 [Part 2 recording](https://berkeley.zoom.us/rec/play/sK3DatTuV3UacrVkX80UFAgJNvJ0RSYVpLrfUeoqX_ZcwDVDjWmbO2w8Pkqq6k939ogY5aUaByuyeA2k.D4s2Yl5tA4Hj6sIo?startTime=1660680616000)
 [Part 3 recording](https://berkeley.zoom.us/rec/play/33rQ4JQmTevD9SEIcc07qkGV0OfQeNbGA_6SQGYoLqWTSuwa23YeRUOX9WFIiz0VELrCazII91q7gb1N.-ZjrJzAJa7BBwxrb?startTime=1660765991000)
 [Part 4 recording](https://berkeley.zoom.us/rec/play/FqGHxvH3AhVo3Jr1nCW6mXDIvqkru_njKitfBDGcycWyEF5Pe-GQTj2m91YJsbNZE8i5xUoaazyUEGtk.vdarSOGoMQq0qAm2?startTime=1660852439000)
