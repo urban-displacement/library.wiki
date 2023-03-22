@@ -41,10 +41,9 @@ View(vars)
    * [Part 2](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction-part-2)
 
 ### Spatial analysis in Python
-* SSDAN workshop
-    * [Github](https://github.com/walkerke/umich-workshop-2023)
-    * [slides](https://walker-data.com/umich-workshop-2023/python/#1)
-    * [pygris package documentation](https://walker-data.com/pygris/)
+* [Github](https://github.com/walkerke/umich-workshop-2023)
+* [slides](https://walker-data.com/umich-workshop-2023/python/#1)
+* [pygris package documentation](https://walker-data.com/pygris/)
 
 ***
 
