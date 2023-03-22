@@ -1,5 +1,14 @@
 ## R
 
+* [Web scraping in R](https://www.scrapingdog.com/blog/web-scraping-r)
+* [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
+* [R shiny](https://docs.google.com/presentation/d/1IwEjtDLuDRzDpJlhmhZTeon9ERqq-WaCDZ83fqmO08Y/edit?ts=60e4c903#slide=id.p)
+
+### Spatial analysis of Census data in R (`tigris`)
+* [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
+* [Github repo](https://github.com/walkerke/umich-workshop)
+* [video recording](http://ssdan.net/blog/webinar-resources-r-Mar2021)
+
 ### D-Lab workshops
 * [R Fundamentals](https://github.com/dlab-berkeley/R-Fundamentals)
 * [R Data Wrangling](https://github.com/dlab-berkeley/R-Data-Wrangling)
@@ -15,14 +24,6 @@
 vars <- load_variables(2019, "acs5")
 View(vars)
 ```
-
-### Spatial analysis of Census data in R (`tigris`)
-* [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
-* [Github repo](https://github.com/walkerke/umich-workshop)
-* [video recording](http://ssdan.net/blog/webinar-resources-r-Mar2021)
-
-### [Web scraping]
-* [Web scraping in R](https://www.scrapingdog.com/blog/web-scraping-r)
 
 ***
 
@@ -76,12 +77,6 @@ View(vars)
 ## ZTRAX data
 * [presentation](https://docs.google.com/presentation/d/1Z-0oWe80K6tEQdlbWTExn05bvJtk7AS0juz3QTFhk9Q/edit?usp=sharing) (Patty Frontiera, D-Lab)
 * [other presentation](https://drive.google.com/file/d/1_ECa2OvCIezYh5eTsrGJGrevif9e88NN/view) (Carl Boe, demography)
-
-## RStudio
-* [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
-
-## R shiny
-* [Alex's power point](https://docs.google.com/presentation/d/1IwEjtDLuDRzDpJlhmhZTeon9ERqq-WaCDZ83fqmO08Y/edit?ts=60e4c903#slide=id.p)
 
 ## Data visualization
 * [Urban Institute guide for good data viz](https://urban-institute.medium.com/10-things-a-good-chart-communicates-a2245c0bef23)
