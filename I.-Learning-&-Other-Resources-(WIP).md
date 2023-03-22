@@ -82,26 +82,17 @@ View(vars)
 * [String pattern matching](https://dev.mysql.com/doc/mysql-tutorial-excerpt/5.7/en/pattern-matching.html)
 
 ## D-Lab workshops
+
+### Python
 * [Python Fundamentals](https://github.com/dlab-berkeley/Python-Fundamentals)
-   * [Part 1 recording](https://berkeley.zoom.us/rec/play/_oYLXCAhBJQwIKCGSmAgFQrsioyuQvpL7VVgNabbksnlRfWFNMKNW9Q466W4imuGZxIn5wze8ke_cKr5.GZw3X85EqKmT2S6v?startTime=1660594272000)
-[Part 2 recording](https://berkeley.zoom.us/rec/play/sK3DatTuV3UacrVkX80UFAgJNvJ0RSYVpLrfUeoqX_ZcwDVDjWmbO2w8Pkqq6k939ogY5aUaByuyeA2k.D4s2Yl5tA4Hj6sIo?startTime=1660680616000)
-[Part 3 recording](https://berkeley.zoom.us/rec/play/33rQ4JQmTevD9SEIcc07qkGV0OfQeNbGA_6SQGYoLqWTSuwa23YeRUOX9WFIiz0VELrCazII91q7gb1N.-ZjrJzAJa7BBwxrb?startTime=1660765991000)
-[Part 4 recording](https://berkeley.zoom.us/rec/play/FqGHxvH3AhVo3Jr1nCW6mXDIvqkru_njKitfBDGcycWyEF5Pe-GQTj2m91YJsbNZE8i5xUoaazyUEGtk.vdarSOGoMQq0qAm2?startTime=1660852439000)
-[Python Data Wrangling](https://github.com/dlab-berkeley/Python-Data-Wrangling)
-[Video recording](https://berkeley.zoom.us/rec/play/-UC-Ed4QDixyT-cdN8fLN3N48yW3tV7DCHntTPk6U7Zt38HxJh0ka2TZXDmslUTnOlZfyjLOt63U239x.VCsyHne1o8haUsne?startTime=1664401969000)
-[Python data visualization](https://github.com/dlab-berkeley/Python-Data-Visualization)
-[Video recording](https://berkeley.zoom.us/rec/play/G0CouuPGH3F-UleT2j88h5t8AxZs3jMzYDfJVP1ehehJcgcLhsc3vL32SWTFM5MnTlpyEnSaCk5Sfopj.sM2ptKCu8CPVOM3u?startTime=1665006754000)
-[Python Machine Learning](https://github.com/dlab-berkeley/Python-Machine-Learning)
-[Part 1 recording](https://berkeley.zoom.us/rec/play/HZC0y2cX1DfENw1chD3cz4Nln0XH_ZN_7MNCIcL9qp4F-R0cOGdlonj1IKCRuDseHXODjkJ0aFumZaq8.f_e40lzYV5X9Dcjs?startTime=1664917448000)
-[Part 2 recording](https://berkeley.zoom.us/rec/play/kokZZDaO07_3NgwgWD_g93IPz3-wPtQkVDK5yvCHTRxnVEdXGVQKp1-ejhlfKk1T0efrBFRsdi_9iyqb.djohQ6LmChiNiID7?startTime=1665089845000)
-[Python text analysis](https://github.com/dlab-berkeley/Python-Text-Analysis)
-[Part 1 recording](https://berkeley.zoom.us/rec/play/JwCOmBikHo7mAdo2uDklU9oRZfCe95qbFtdgg1KWe5GVlqryB0gumXGB105JVH3DEPmq8Zqi7ayWTMlP.A3WKKKioVSx00L4o?startTime=1667329070000)
-[Part 2 recording](https://berkeley.zoom.us/rec/play/lYibuDbd7-I7dHOBtg8UEwlH3I4DtssUyXBygCDp4LlJwoQ77LOxjbCdI1YowvF8qEvlSxrYOqxSNg4F.zcFg2-SrfTRDk5Ai?startTime=1667501738000)
-[Python web scraping & APIs](https://github.com/dlab-berkeley/Python-Web-Scraping)
-[Video recording](https://berkeley.zoom.us/rec/play/WJItjSW9DI1Q1QzQ02nS2vk6XJiOu2syS1hr0Wd3jFW8aLgsV_c2YA0zmo1BUpwHFgLK75OFYtJgk3-f.y-8-PfFTa76FDQLY?continueMode=true)
-[R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
-[Part 1 recording](https://berkeley.zoom.us/rec/play/VhYI18RoAv4IiQPYakn2sXcTImWUq66toRHHIfkdI7_boTT4LpPlpMcKmLbzZ6_A9a3JmiLjK-o5IoVk.PalyDGRjqrhqceLL?startTime=1669745044000)
-[Part 2 recording](https://berkeley.zoom.us/rec/play/iRhjfy48pvRssFT_mbrztBPEdvOgZUVqg9cMiKui3OPMCENR5uufu7EUKpNrcodRSfBNlyYtGjtEdxZy.TmkMtH3YTpiAcvAv?startTime=1669917636000)
-Twitter text analysis in Python
-[Part 1](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction)
-[Part 2](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction-part-2)
+* [Python Data Wrangling](https://github.com/dlab-berkeley/Python-Data-Wrangling)
+* [Python data visualization](https://github.com/dlab-berkeley/Python-Data-Visualization)
+* [Python Machine Learning](https://github.com/dlab-berkeley/Python-Machine-Learning)
+* [Python text analysis](https://github.com/dlab-berkeley/Python-Text-Analysis)
+* [Python web scraping & APIs](https://github.com/dlab-berkeley/Python-Web-Scraping)
+* Twitter text analysis in Python
+   * [Part 1](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction)
+   * [Part 2](https://dlab.berkeley.edu/news/twitter-text-analysis-friendly-introduction-part-2)
+
+### R
+* [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
