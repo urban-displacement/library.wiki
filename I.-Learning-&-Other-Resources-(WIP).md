@@ -50,6 +50,10 @@ View(vars)
 ## Translating between Python and R  
 * [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
+## Geocoding
+* [Esri geocoding](https://doc.arcgis.com/en/arcgis-online/reference/geocode.htm)
+* [tidygeocoder (R)](https://cran.r-project.org/web/packages/tidygeocoder/vignettes/tidygeocoder.html)
+
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
