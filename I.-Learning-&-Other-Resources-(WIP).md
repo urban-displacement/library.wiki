@@ -19,7 +19,7 @@
 * [Github repo](https://github.com/walkerke/umich-workshop) (need [API key](https://api.census.gov/data/key_signup.html))
 * [video recording](https://www.youtube.com/channel/UCCInmWMz0NVF9tA7-uCfUDg)
 * Kyle Walker's [book](https://walker-data.com/census-r/index.html)
-* To look at 2019 ACS variables:
+* [Load census variables](https://rdrr.io/cran/tidycensus/man/load_variables.html). For example, to look at 2019 5-year ACS variables:
 ```
 vars <- load_variables(2019, "acs5")
 View(vars)
