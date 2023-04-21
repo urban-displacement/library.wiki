@@ -13,6 +13,7 @@
 * [R Fundamentals](https://github.com/dlab-berkeley/R-Fundamentals)
 * [R Data Wrangling](https://github.com/dlab-berkeley/R-Data-Wrangling)
 * [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
+* [R Deep Learning](https://github.com/dlab-berkeley/R-Deep-Learning)
 
 ### Census data in R (`tidycensus`)
 * [Slides](http://walker-data.com/umich-workshop/census-data-in-r/slides/#1)
