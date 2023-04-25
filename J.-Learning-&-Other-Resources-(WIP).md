@@ -4,6 +4,7 @@
 * [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 * [R shiny](https://docs.google.com/presentation/d/1IwEjtDLuDRzDpJlhmhZTeon9ERqq-WaCDZ83fqmO08Y/edit?ts=60e4c903#slide=id.p)
 * [UChicago R spatial tutorials](https://spatialanalysis.github.io/tutorials/)
+* [Urban Institute - R mapping and geospatial analysis guide](https://urbaninstitute.github.io/r-at-urban/mapping.html)
 
 ### Spatial analysis of Census data in R (`tigris`)
 * [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
