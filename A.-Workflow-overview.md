@@ -15,7 +15,7 @@ Below is a diagram that explains:
 
 ## Data
 
-1. All raw files will be stored in the shared udpdata Google Drive `raw` folder ***(As of June 2023, Google Drive is limiting storage space so we are looking for an alternative solution using Box.com. See your supervisor about this)***. To access them, you'll need to transfer them to either the UDP or your personal EML server using the `gdrive` command in the terminal or the `googledrive` function in R (see `Transferring files` page for instructions). If a data file is stored in multiple locations, make sure the filepath is identical in all locations, to avoid filepath issues (see [Filepath protocol](https://github.com/urban-displacement/UDP-template/wiki/7.-Filepath-protocol)).
+1. All raw files will be stored in the shared udpdata Google Drive `raw` folder ***(!!! As of June 2023, Google Drive is limiting storage space so we are looking for an alternative solution using Box.com. See your supervisor about this)***. To access them, you'll need to transfer them to either the UDP or your personal EML server using the `gdrive` command in the terminal or the `googledrive` function in R (see `Transferring files` page for instructions). If a data file is stored in multiple locations, make sure the filepath is identical in all locations, to avoid filepath issues (see [Filepath protocol](https://github.com/urban-displacement/UDP-template/wiki/7.-Filepath-protocol)).
 
 2. **NEVER STORE RAW DATA WITH PERSONALLY IDENTIFIABLE INFORMATION (PII) ON YOUR LOCAL COMPUTER, EVEN TEMPORARILY. THIS GOES AGAINST HUMAN SUBJECTS IRB PROTOCOLS AND IS A FIREABLE OFFENSE**
 
