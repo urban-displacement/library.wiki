@@ -17,7 +17,7 @@
 * [R Machine Learning](https://github.com/dlab-berkeley/R-Machine-Learning)
 * [R Deep Learning](https://github.com/dlab-berkeley/R-Deep-Learning)
 
-### Census data in R (`tidycensus`)
+### US census data in R (`tidycensus`)
 * [Slides](http://walker-data.com/umich-workshop/census-data-in-r/slides/#1)
 * [Github repo](https://github.com/walkerke/umich-workshop) (need [API key](https://api.census.gov/data/key_signup.html))
 * [video recording](https://www.youtube.com/channel/UCCInmWMz0NVF9tA7-uCfUDg)
@@ -27,6 +27,10 @@
 vars <- load_variables(2019, "acs5")
 View(vars)
 ```
+
+### Canadian census data in R (`cancensus`)
+* [Full documentation](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://cran.r-project.org/web/packages/cancensus/cancensus.pdf)
+* Other documentation [here](https://mountainmath.github.io/cancensus/) and [here](https://cran.r-project.org/web/packages/cancensus/vignettes/cancensus.html)
 
 ***
 
