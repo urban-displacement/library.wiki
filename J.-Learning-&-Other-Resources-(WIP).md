@@ -61,6 +61,9 @@ View(vars)
 * [Esri geocoding](https://doc.arcgis.com/en/arcgis-online/reference/geocode.htm)
 * [tidygeocoder (R)](https://cran.r-project.org/web/packages/tidygeocoder/vignettes/tidygeocoder.html)
 
+## Google Earth Engine API
+* [Mapping Time-Series Satellite Images with Google Earth Engine API](https://dlab.berkeley.edu/news/mapping-time-series-satellite-images-google-earth-engine-api-1)
+
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
