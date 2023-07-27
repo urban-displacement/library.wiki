@@ -96,6 +96,7 @@ View(vars)
 * [Data viz decision tree](https://twitter.com/kdnuggets/status/1497194733998907438?s=27)
 * [R color picker](https://learnui.design/tools/data-color-picker.html#divergent)
 * [Color gradient generator](https://colordesigner.io/gradient-generator)
+* [Generate categorical color palettes](http://vrl.cs.brown.edu/color)
 
 ## Git branching & merging
 * [this](https://www.youtube.com/watch?v=QV0kVNvkMxc) & [this](https://www.youtube.com/watch?v=XX-Kct0PfFc)
