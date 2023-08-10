@@ -2,6 +2,13 @@ _See [this unresolved Github issue](https://github.com/urban-displacement/UDP-te
 
 _Read about the EML cluster [here](https://eml.berkeley.edu/cluster)._
 
+## Examples of helper & submitter scripts:
+* simple [helper](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_submitter.sh)
+* slightly more complicated [helper](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_submitter.sh)
+
+
+---------------------------
+
 # What is a bash script and why would you ever use one?
 
 From Wikipedia: 
