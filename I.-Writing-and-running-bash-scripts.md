@@ -1,3 +1,5 @@
+_See [this unresolved Github issue](https://github.com/urban-displacement/UDP-template/issues/5) where I explain what needs to be added to this page._
+
 _Read about the EML cluster [here](https://eml.berkeley.edu/cluster)._
 
 # What is a bash script and why would you ever use one?
