@@ -67,7 +67,7 @@ View(vars)
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
-# Historical time series of Google Maps Street View
+## Historical time series of Google Maps Street View
 * [Zoetrope](https://zoetrope.pythonanywhere.com/)
 
 ## Unix
