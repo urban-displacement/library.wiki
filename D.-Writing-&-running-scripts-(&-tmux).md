@@ -16,8 +16,6 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
     a. tmux will only show the last part of the output when you run code. To scroll, press ctrl + b and then [ and then scroll using the up and down arrows on your keyboard (not the mouse). Press `q` to quit scrolling.
 5. Type "R" and hit enter to open R in Terminus. A `>` should appear. To run code you can either type and enter R code directly in Terminus, or highlight part of the existing script and use the [Ctrl+Enter] keyboard shortcut (this will only work if your script is a .R file; this doesn't work with .Rmd files).
 
-### [tmux cheatsheet](https://tmuxcheatsheet.com/)
-
 ### tmux instructions:
 1. To open a new tmux session, in the Sublime terminus, type `tmux`. A green line should appear.
 2. To see which tmux sessions are already running (you shouldn't keep them open unless you need to still work on them), enter `tmux ls`. They should be numbered.
