@@ -18,12 +18,12 @@ Be sure to download the program first. [Here](https://data36.com/sublime-text-da
 
 ### [tmux cheatsheet](https://tmuxcheatsheet.com/)
 
-### To test that tmux works:
-1. In Sublime Terminus, type tmux to have shell inside the server. A green line will appear.
-2. Close and reopen Sublime to test
-3. ssh into tmux again and a new session (“1”) will be created
-4. Type tmux a -t 0 to take you back to the first session. 
-5. To exit your tmux session, press [Ctrl+D].
+### tmux instructions:
+1. To open a new tmux session, in the Sublime terminus, type `tmux`. A green line should appear.
+2. To see which tmux sessions are already running (you shouldn't keep them open unless you need to still work on them), enter `tmux ls`. They should be numbered.
+3. To enter an existing tmux session, enter `tmux a -t [# of session]`.
+4. To exit (but not kill) your tmux session, press `[Ctrl+D]` on your keyboard.
+5. To kill a tmux sesion, enter `tmux kill-session -t [# of session]`.
 
 See [tmux cheatsheet](https://tmuxcheatsheet.com/) for more tmux commands.
 
