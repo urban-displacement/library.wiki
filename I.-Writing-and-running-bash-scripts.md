@@ -8,32 +8,36 @@ But this article is restricted to specifically the use of bash scripts insofar a
 
 Suppose you want to do an operation on files with a dynamic directory name, and no amount of documentation, Stackoverflow, or generous use of recursive flags and wildcard operators are getting you any closer to your task without breaking down and taking the brute force approach. You could enter the command directly into the bash shell, press the (^) key, navigate to the portion of text that needs to be changed, manually change it, and run the command again. You can do that K times, for M files in your directories, with string edit distances of length M. This will invite up to K*M*N typographic errors and an exponentially greater amount of work than if you could write the operation *once* and do the command over a loop. 
 
+This is *one* way to solve this problem. It is not the best, it is but a simple demonstration. You will invariably find better ways of doing things as you work more with bash. 
+
 ## START `example.sh`
 
-Always start the first line of a `.sh` script with `#!/usr/bin/bash` - this informs the operating system that your script will start a bash shell. 
+```
+#!/usr/bin/bash
+```
+> Always start the first line of a `.sh` script with `#!/usr/bin/bash` - this informs the operating system that your script will start a bash shell. 
 
 ```
+declare -a dirs=("connecticut" "delaware"  "florida" "indiana" "missouri" "ohio" "south_carolina" "texas")
+arraylength=${#dirs[@]}
 
-#!/usr/bin/bash
-
-
-
-declare -a states=("connecticut" "delaware"  "florida" "indiana" "missouri" "ohio" "south_carolina" "texas")
-arraylength=${#states[@]}
+```
+> Create an array of the subdirectories you wish to write to and the path to the parent directory
 
 for ((it = 1; it < arraylength; it++)); do
 
-FILE="/accounts/projects/timthomas/udp/data/evictionresearch/${states[$it]}/d4_dem_est_allcases_pii.qs"
+FILE="/path/to/new/directory/${dirs[$it]}/filename.ext"
       
       if [ -f "$FILE" ]; then
         echo "$FILE already exists."
       else 
         echo "$FILE does not exist."
-       scp user@berkeley.edu:~/data/evictionresearch/${states[$it]}}
+        operation /path/to/old/directory${dirs[$it]}/filename.ext $FILE
       fi
       done
 
 ```
+ > Loop over the subdirectories where you expect the file to be that you wish to do `operation` on. If it is not present, then do the `operation` where the file is known to be located -> where you would like it to be. `operation` can be `scp`, `cp`, `mv`, other arguments can be added- just be sure to read the documentation of whatever it is you're doing and always try a small reprex of the command inside of the loop before iterating over a command you have not tested on a base case. 
 
 ## END `example.sh`
 
