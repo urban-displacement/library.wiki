@@ -32,6 +32,7 @@ arraylength=${#dirs[@]}
 ```
 > Create an array of the subdirectories you wish to write to and the path to the parent directory
 
+```
 for ((it = 1; it < arraylength; it++)); do
 
 FILE="/path/to/new/directory/${dirs[$it]}/filename.ext"
@@ -45,6 +46,7 @@ FILE="/path/to/new/directory/${dirs[$it]}/filename.ext"
       done
 
 ```
+
  > Loop over the subdirectories where you expect the file to be that you wish to do `operation` on. If it is not present, then do the `operation` where the file is known to be located -> where you would like it to be. `operation` can be `scp`, `cp`, `mv`, other arguments can be added- just be sure to read the documentation of whatever it is you're doing and always try a small reprex of the command inside of the loop before iterating over a command you have not tested on a base case. 
 
 ## END `example.sh`
