@@ -85,15 +85,7 @@ Subsequent information assumes you have at least read that page and have a worki
 
 Suppose the operation you wish to repeat now is submitting a job to the EML cluster, because it will either 1) take more time to run than you're willing to sit at the computer in a single session, 2) requires a great deal of computational resources, 3) is effectively the same series of R commands with varying input arguments, or all of the above. 
 
-## Examples of helper & submitter scripts:
-
-* simple [helper](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_submitter.sh)
-
-* slightly more complicated [helper](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_submitter.sh)
-
----------------------------
-
-# One possible use case and workflow:
+## Example scenario
 
 1. Submitting several jobs to the SLURM queue with varying commands to parallelize what would normally be a serial process. 
 
@@ -103,17 +95,25 @@ Fortunately, the order in which you process them doesn't matter, so long as they
 
 2. 
 
-# Things to know before submitting
+### Things to know before submitting
 
 - Remember to add a variable in your script that parses arguments passed into it via your bash loop, if the purpose of using bash scripts is to allow multiple jobs with distinct arguments to run 'in parallel'. 
 - Feedback on what your script is doing while you are not in an interactive session can be helpful in debugging or checking up on the progress of longer scripts. Adding print statements indicating when a new iteration of a job has begun by concatenating "Starting..." and the relevant arguments is often enough. If you need more details, printing a statement such as "This took `x` amount of time" where `x` is the difference of a timestamp recorded at the beginning of a loop and a timestamp recorded after the operation you wish to measure. 
 - The `squeue` command prints a list of all running, pending, or canceling jobs.
 - You can set up email notifications for a job's completion status using arguments to the `sbatch` command. 
 
-# Things to know after submission
+### Things to know after submission
 - You can cancel any job submitted on your own account using `scancel [jobid]`
 - You can read the output of your job with `cat slurm-[job_id].out`
 
+## Example scripts
+
+* simple [helper](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_submitter.sh)
+
+* slightly more complicated [helper](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_submitter.sh)
+
+---------------------------
+
 # Still have questions? 
-- The EML cluster page is available [here](https://eml.berkeley.edu/cluster)
+- Review the ocumentation listed above
 - Add it to the wiki!
