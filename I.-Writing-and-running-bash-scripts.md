@@ -1,22 +1,56 @@
-_See [this unresolved Github issue](https://github.com/urban-displacement/UDP-template/issues/5) where I explain what needs to be added to this page._
+# What is a bash script and why would you ever use one?
+
+When you login to your EML account, the first window you will see is a shell interface with which you can enter text to interact with a computer program. The name of the default shell in Linux is 'Bash', hence the name 'bash scripts'. 'Bash' is also the name of the command language. 
+
+The command line interface and bash scripts can be used for many, many, many, applications and it would not be a waste of time to familiarize yourself with seemingly esoteric Unix/Linux commands. There is a free, open source course translated into several human languages from MIT called [The Missing Semester](https://missing.csail.mit.edu/). The shell, CLI, and scripting are but a few lectures of this class; the rest of it is worth looking into as well if this concept of filling in seldom-taught CS literacy is alluring to you. 
+
+But this article is restricted to specifically the use of bash scripts insofar as their programmatic command line interactions and job submissions. 
+
+Suppose you want to do an operation on files with a dynamic directory name, and no amount of documentation, Stackoverflow, or generous use of recursive flags and wildcard operators are getting you any closer to your task without breaking down and taking the brute force approach. You could enter the command directly into the bash shell, press the (^) key, navigate to the portion of text that needs to be changed, manually change it, and run the command again. You can do that K times, for M files in your directories, with string edit distances of length M. This will invite up to K*M*N typographic errors and an exponentially greater amount of work than if you could write the operation *once* and do the command over a loop. 
+
+## START `example.sh`
+
+Always start the first line of a `.sh` script with `#!/usr/bin/bash` - this informs the operating system that your script will start a bash shell. 
+
+```
+
+#!/usr/bin/bash
+
+
+
+declare -a states=("connecticut" "delaware"  "florida" "indiana" "missouri" "ohio" "south_carolina" "texas")
+arraylength=${#states[@]}
+
+for ((it = 1; it < arraylength; it++)); do
+
+FILE="/accounts/projects/timthomas/udp/data/evictionresearch/${states[$it]}/d4_dem_est_allcases_pii.qs"
+      
+      if [ -f "$FILE" ]; then
+        echo "$FILE already exists."
+      else 
+        echo "$FILE does not exist."
+       scp user@berkeley.edu:~/data/evictionresearch/${states[$it]}}
+      fi
+      done
+
+```
+
+## END `example.sh`
 
 _Read about the EML cluster [here](https://eml.berkeley.edu/cluster)._
 
-## Examples of helper & submitter scripts:
-* simple [helper](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_submitter.sh)
-* slightly more complicated [helper](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_submitter.sh)
+Subsequent information assumes you have at least read that page and have a working familiarity with what 'SLURM', 'batch job', 'cluster', 'memory', 'priority' mean.
 
+Suppose the operation you wish to repeat now is submitting a job to the EML cluster, because it will either 1) take more time to run than you're willing to sit at the computer in a single session, 2) requires a great deal of computational resources, 3) is effectively the same series of R commands with varying input arguments, or all of the above. 
+
+## Examples of helper & submitter scripts:
+
+* simple [helper](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/create_CPA_tables_submitter.sh)
+
+* slightly more complicated [helper](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_submitter.sh)
 
 ---------------------------
 
-# What is a bash script and why would you ever use one?
-
-From Wikipedia: 
-> Bash is a [command processor](https://en.wikipedia.org/wiki/Command-line_interpreter) that typically runs in a [text window](https://en.wikipedia.org/wiki/Terminal_emulator) where the user types commands that cause actions. Bash can also read and execute commands from a file, called a [shell script](https://en.wikipedia.org/wiki/Shell_script).
-
-Technically what you'll be writing and running are *shell* scripts, but the command processor we're using them in is Bash, hence 'bash script'.
-
-A bash script can be used for many things, but so far their greatest advantage is that they allow for the automation of command line interactions.
 
 # One possible use case and workflow:
 
@@ -31,6 +65,7 @@ Fortunately, the order in which you process them doesn't matter, so long as they
 # Things to know before submitting
 - you can check your job status with `squeue`, but you must be logged into the server from which you submitted your job
 - unless you specifically enter print statements in the script you wish to automate, there is no other way to monitor whether or not your script is producing the expected output. It may be useful to test a small for loop or a small sample size of your data before running a script that uses a lot of time or memory
+
 # Things to know after submission
 - The EML dashboard is available [here](https://eml.berkeley.edu/monitoring)
 - The general overview and SLURM dashboards will most likely suit your needs
