@@ -6,7 +6,7 @@ This is not a comprehensive guide, but an example of a few instances in which yo
 
 This can be quite dense, but it's a good habit to familiarize yourself with documentation and reference manuals whenever you learn a new computer language. 
 
-[Available here](https://www.gnu.org/software/bash/manual/bash.html).
+[Available here](https://www.gnu.org/software/bash/manual/bash.html)
 
 ## Linux Bash Shell Cheat Sheet
 
@@ -16,7 +16,9 @@ A condensed version of the reference manual linked above from the University of 
 
 ## MIT 'Missing' CS Semester
 
-There is a free, open source course translated into several human languages from MIT called [The Missing Semester](https://missing.csail.mit.edu/). The shell, CLI, and scripting are but a few lectures of this class; the rest of it is worth looking into as well if this concept of filling in seldom-taught CS literacy is alluring to you. 
+This is a free, open source course translated into several human languages. The shell, CLI, and scripting are but a few lectures of this class; the rest of it is worth looking into as well if this concept of filling in seldom-taught CS literacy is alluring to you. 
+
+[Available here](https://missing.csail.mit.edu/)
 
 ## EML cluster, job submission, SLURM commands, memory
 
