@@ -1,3 +1,25 @@
+# Documentation
+
+This is not a comprehensive guide, but an example of a few instances in which you might benefit from using `.sh` scripts while working on the EML server. Most, if not all, remaining questions can be found in the documentation or on EML's user guide page. 
+
+## Bash Reference Manual
+
+This can be quite dense, but it's a good habit to familiarize yourself with documentation and reference manuals whenever you learn a new computer language. 
+
+[Available here](https://www.gnu.org/software/bash/manual/bash.html).
+
+## Linux Bash Shell Cheat Sheet
+
+A condensed version of the reference manual linked above from the University of Alabama
+
+[Available here](https://hpc.ua.edu/wp-content/uploads/2022/02/Linux_bash_cheat_sheet.pdf)
+
+## EML cluster, job submission, SLURM commands, memory
+
+EML has written an excellent user guide for their high performance computing cluster. 
+
+[Available here](https://eml.berkeley.edu/cluster)
+
 # What is bash?
 
 When you login to your EML account, the first window you will see is a shell interface with which you can enter text to interact with a computer program. 'Bash' is the name of the default shell in Linux and also the name of the command language. 
@@ -49,16 +71,6 @@ FILE="/path/to/new/directory/${dirs[$it]}/filename.ext"
 
 If you navigate to the directory in which this file was created and enter the command `bash example.sh`, this script will run and you will see the `echo` statements printed to the terminal. 
 
-# Documentation
-
-## Bash Reference Manual
-
-[Available here](https://www.gnu.org/software/bash/manual/bash.html). This can be quite dense, but it's a good habit to familiarize yourself with documentation and reference manuals whenever you learn a new computer language. 
-
-## Linux Bash Shell Cheat Sheet
-
-[Available here, from the University of Alabama](https://hpc.ua.edu/wp-content/uploads/2022/02/Linux_bash_cheat_sheet.pdf)
-
 # Submitting jobs
 
 _Read about the EML cluster [here](https://eml.berkeley.edu/cluster)._
@@ -86,21 +98,16 @@ Fortunately, the order in which you process them doesn't matter, so long as they
 2. 
 
 # Things to know before submitting
-- you can check your job status with `squeue`, but you must be logged into the server from which you submitted your job
-- unless you specifically enter print statements in the script you wish to automate, there is no other way to monitor whether or not your script is producing the expected output. It may be useful to test a small for loop or a small sample size of your data before running a script that uses a lot of time or memory
+
+- Remember to add a variable in your script that parses arguments passed into it via your bash loop, if the purpose of using bash scripts is to allow multiple jobs with distinct arguments to run 'in parallel'. 
+- Feedback on what your script is doing while you are not in an interactive session can be helpful in debugging or checking up on the progress of longer scripts. Adding print statements indicating when a new iteration of a job has begun by concatenating "Starting..." and the relevant arguments is often enough. If you need more details, printing a statement such as "This took `x` amount of time" where `x` is the difference of a timestamp recorded at the beginning of a loop and a timestamp recorded after the operation you wish to measure. 
+- The `squeue` command prints a list of all running, pending, or canceling jobs.
+- You can set up email notifications for a job's completion status using arguments to the `sbatch` command. 
 
 # Things to know after submission
-- The EML dashboard is available [here](https://eml.berkeley.edu/monitoring)
-- The general overview and SLURM dashboards will most likely suit your needs
-# These steps don't quite fit your use case? 
+- You can cancel any job submitted on your own account using `scancel [jobid]`
+- You can read the output of your job with `cat slurm-[job_id].out`
+
+# Still have questions? 
 - The EML cluster page is available [here](https://eml.berkeley.edu/cluster)
 - Add it to the wiki!
-
-To add (will be in step 2 of workflow)
-- how to create helper & submitter bash scripts, pass in arguments in R script, create for-loops, etc. 
-- how to run the bash scripts, which folder to run them from, etc. (navigate to folder the .sh file is located in, then type bash join_mig_submitter.sh into the terminal)
-- how to print statements like "Starting..." and "This took x amount of time" and read the output with cat slurm-[job_id].out
-- how to automate cancelling a job if one of them fails (scancel [job_id -- # only]). NOTE: you'll never be able to cancel a job submitted by another user, BUT if you're using the UDP server you might do this accidentally (but it's very unlikely)
-give a specific example!
-- how to run a job that requires a lot of memory: https://eml.berkeley.edu/cluster#bigmem
-- how to run manually - for example: sbatch -C mem768g join_mig_submitter.sh [year] (if I need a lot of memory)
