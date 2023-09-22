@@ -113,5 +113,5 @@ Fortunately, the order in which you process them doesn't matter, so long as they
 ---------------------------
 
 # Still have questions? 
-- Review the ocumentation listed above
+- Review the documentation listed above
 - Add it to the wiki!
