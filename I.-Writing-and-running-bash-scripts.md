@@ -14,6 +14,10 @@ A condensed version of the reference manual linked above from the University of 
 
 [Available here](https://hpc.ua.edu/wp-content/uploads/2022/02/Linux_bash_cheat_sheet.pdf)
 
+## MIT 'Missing' CS Semester
+
+There is a free, open source course translated into several human languages from MIT called [The Missing Semester](https://missing.csail.mit.edu/). The shell, CLI, and scripting are but a few lectures of this class; the rest of it is worth looking into as well if this concept of filling in seldom-taught CS literacy is alluring to you. 
+
 ## EML cluster, job submission, SLURM commands, memory
 
 EML has written an excellent user guide for their high performance computing cluster. 
@@ -28,7 +32,7 @@ When you login to your EML account, the first window you will see is a shell int
 
 A bash script is a series of commands written in the bash command language that can be run using `bash script_name.sh`. 
 
-The command line interface and bash scripts can be used for many, many, many, applications and it would not be a waste of time to familiarize yourself with seemingly esoteric Unix/Linux commands. There is a free, open source course translated into several human languages from MIT called [The Missing Semester](https://missing.csail.mit.edu/). The shell, CLI, and scripting are but a few lectures of this class; the rest of it is worth looking into as well if this concept of filling in seldom-taught CS literacy is alluring to you. 
+The command line interface and bash scripts can be used for many, many, many, applications and it would not be unwise to familiarize yourself with seemingly esoteric Unix/Linux commands.
 
 # Why would you use one?
 
