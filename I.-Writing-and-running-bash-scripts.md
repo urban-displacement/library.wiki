@@ -1,14 +1,22 @@
-# What is a bash script and why would you ever use one?
+# What is bash?
 
-When you login to your EML account, the first window you will see is a shell interface with which you can enter text to interact with a computer program. The name of the default shell in Linux is 'Bash', hence the name 'bash scripts'. 'Bash' is also the name of the command language. 
+When you login to your EML account, the first window you will see is a shell interface with which you can enter text to interact with a computer program. 'Bash' is the name of the default shell in Linux and also the name of the command language. 
+
+# What is a bash script?
+
+A bash script is a series of commands written in the bash command language that can be run using `bash script_name.sh`. 
 
 The command line interface and bash scripts can be used for many, many, many, applications and it would not be a waste of time to familiarize yourself with seemingly esoteric Unix/Linux commands. There is a free, open source course translated into several human languages from MIT called [The Missing Semester](https://missing.csail.mit.edu/). The shell, CLI, and scripting are but a few lectures of this class; the rest of it is worth looking into as well if this concept of filling in seldom-taught CS literacy is alluring to you. 
+
+# Why would you use one?
 
 But this article is restricted to specifically the use of bash scripts insofar as their programmatic command line interactions and job submissions. 
 
 Suppose you want to do an operation on files with a dynamic directory name, and no amount of documentation, Stackoverflow, or generous use of recursive flags and wildcard operators are getting you any closer to your task without breaking down and taking the brute force approach. You could enter the command directly into the bash shell, press the (^) key, navigate to the portion of text that needs to be changed, manually change it, and run the command again. You can do that K times, for M files in your directories, with string edit distances of length M. This will invite up to K*M*N typographic errors and an exponentially greater amount of work than if you could write the operation *once* and do the command over a loop. 
 
 This is *one* way to solve this problem. It is not the best, it is but a simple demonstration. You will invariably find better ways of doing things as you work more with bash. 
+
+# How do you write them?
 
 ## START `example.sh`
 
@@ -41,6 +49,18 @@ FILE="/path/to/new/directory/${dirs[$it]}/filename.ext"
 
 ## END `example.sh`
 
+# Documentation
+
+## Bash Reference Manual
+
+[Available here](https://www.gnu.org/software/bash/manual/bash.html). This can be quite dense, but it's a good habit to familiarize yourself with documentation and reference manuals whenever you learn a new computer language. 
+
+## Linux Bash Shell Cheat Sheet
+
+[Available here, from the University of Alabama](https://hpc.ua.edu/wp-content/uploads/2022/02/Linux_bash_cheat_sheet.pdf)
+
+# Submitting jobs
+
 _Read about the EML cluster [here](https://eml.berkeley.edu/cluster)._
 
 Subsequent information assumes you have at least read that page and have a working familiarity with what 'SLURM', 'batch job', 'cluster', 'memory', 'priority' mean.
@@ -54,7 +74,6 @@ Suppose the operation you wish to repeat now is submitting a job to the EML clus
 * slightly more complicated [helper](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_helper.sh) & [submitter](https://github.com/urban-displacement/lacp/blob/main/code/join_mig_submitter.sh)
 
 ---------------------------
-
 
 # One possible use case and workflow:
 
