@@ -87,13 +87,11 @@ Suppose the operation you wish to repeat now is submitting a job to the EML clus
 
 ## Example scenario
 
-1. Submitting several jobs to the SLURM queue with varying commands to parallelize what would normally be a serial process. 
+Submitting several jobs to the SLURM queue with varying commands to parallelize what would normally be a serial process. 
 
 Suppose you know you'll have to apply the exact same function to `M` number of records, but you're only able to process `D` of them at a time. You have a good estimate that it will take `t` minutes to process `D` records, but `M >> D` so the ETA of when this would be completed is going to be at least `(M // D) * t` minutes. 
 
 Fortunately, the order in which you process them doesn't matter, so long as they get done. It'd be nice if you could somehow partition your data into `N = ceil(M / D)` groups of size D, start `N` R sessions, then run them all consecutively. While you *can* parallelize such operations in R, that can be quite a bit of coding on top of what you've already written to have the script do what it needs to do. One way to get around this is to submit `N` jobs to the SLURM queue using a bash script that iterates through some index that corresponds with the `D` sized partition you need at a time. 
-
-2. 
 
 ### Things to know before submitting
 
@@ -102,7 +100,7 @@ Fortunately, the order in which you process them doesn't matter, so long as they
 - The `squeue` command prints a list of all running, pending, or canceling jobs.
 - You can set up email notifications for a job's completion status using arguments to the `sbatch` command. 
 
-### Things to know after submission
+### Things to know after submitting
 - You can cancel any job submitted on your own account using `scancel [jobid]`
 - You can read the output of your job with `cat slurm-[job_id].out`
 
