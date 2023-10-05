@@ -100,6 +100,7 @@ View(vars)
 * [R color picker](https://learnui.design/tools/data-color-picker.html#divergent)
 * [Color gradient generator](https://colordesigner.io/gradient-generator)
 * [Generate categorical color palettes](http://vrl.cs.brown.edu/color)
+* [MoMa color palette](https://github.com/BlakeRMills/MoMAColors)
 
 ## Git branching & merging
 * [this](https://www.youtube.com/watch?v=QV0kVNvkMxc) & [this](https://www.youtube.com/watch?v=XX-Kct0PfFc)
