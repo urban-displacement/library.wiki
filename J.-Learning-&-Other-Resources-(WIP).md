@@ -104,8 +104,9 @@ View(vars)
 * [Generate categorical color palettes](http://vrl.cs.brown.edu/color)
 * [MoMa color palette](https://github.com/BlakeRMills/MoMAColors)
 
-## Git branching & merging
-* [this](https://www.youtube.com/watch?v=QV0kVNvkMxc) & [this](https://www.youtube.com/watch?v=XX-Kct0PfFc)
+## Git
+* branching & merging: [this](https://www.youtube.com/watch?v=QV0kVNvkMxc) & [this](https://www.youtube.com/watch?v=XX-Kct0PfFc)
+* [removing data from commit history of repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
 
 ## Berkeley statistical consulting
 * https://statistics.berkeley.edu/consulting
