@@ -55,6 +55,9 @@ View(vars)
 
 ***
 
+## Urban Data Science
+* [Urban Data Science course](https://urbandatascience.its.ucla.edu/) & [Github repo](https://github.com/UCLALuskin/urbandatascience/tree/main)
+
 ## Translating between Python and R  
 * [Pandas (Python) functions and R equivalents](https://pandas.pydata.org/docs/getting_started/comparison/comparison_with_r.html)
 
