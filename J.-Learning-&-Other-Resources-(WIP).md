@@ -28,9 +28,9 @@ vars <- load_variables(2019, "acs5")
 View(vars)
 ```
 
-### Canadian census data in R (`cancensus`)
-* [Full documentation](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://cran.r-project.org/web/packages/cancensus/cancensus.pdf)
-* Other documentation [here](https://mountainmath.github.io/cancensus/) and [here](https://cran.r-project.org/web/packages/cancensus/vignettes/cancensus.html)
+### Canadian census data
+* [Census Mapper](https://censusmapper.ca/)
+* Documentation on `cancensus` R package [here](https://mountainmath.github.io/cancensus/) and [here](https://cran.r-project.org/web/packages/cancensus/vignettes/cancensus.html)
 
 ***
 
