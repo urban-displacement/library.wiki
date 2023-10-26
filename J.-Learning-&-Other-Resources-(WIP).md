@@ -73,6 +73,9 @@ View(vars)
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
+## Visual Studio
+* [Visual Studio tutorial videos](https://code.visualstudio.com/docs/getstarted/introvideos)
+
 ## Historical time series of Google Maps Street View
 * [Zoetrope](https://zoetrope.pythonanywhere.com/)
 
