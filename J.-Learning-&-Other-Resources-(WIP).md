@@ -6,6 +6,7 @@
 * [UChicago R spatial tutorials](https://spatialanalysis.github.io/tutorials/)
 * [Urban Institute - R mapping and geospatial analysis guide](https://urbaninstitute.github.io/r-at-urban/mapping.html)
 * [Spacial Social Networks](https://friendlycities-gatech.github.io/SSN_tutorial/)
+* [Bivariate choropleth maps](https://cran.r-project.org/web/packages/biscale/vignettes/biscale.html)
 
 ### Spatial analysis of Census data in R (`tigris`)
 * [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
