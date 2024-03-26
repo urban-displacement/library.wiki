@@ -7,6 +7,7 @@
 * [Urban Institute - R mapping and geospatial analysis guide](https://urbaninstitute.github.io/r-at-urban/mapping.html)
 * [Spacial Social Networks](https://friendlycities-gatech.github.io/SSN_tutorial/)
 * [Bivariate choropleth maps](https://cran.r-project.org/web/packages/biscale/vignettes/biscale.html)
+* [OpenStreeMap data in R](https://github.com/ropensci/osmdata)
 
 ### Spatial analysis of Census data in R (`tigris`)
 * [Slides](http://walker-data.com/umich-workshop/spatial-analysis/slides/#1)
@@ -57,6 +58,10 @@ View(vars)
 * [Spatial Data Science for Social Geography](https://martinfleischmann.net/sds/)
 
 ***
+
+## Transit data
+* [Transitland API](https://www.transit.land/feeds/f-drsb-wrta)
+* [GTFS](https://transitfeeds.com/p/massdot/108)
 
 ## Urban Data Science
 * [Urban Data Science course](https://urbandatascience.its.ucla.edu/) & [Github repo](https://github.com/UCLALuskin/urbandatascience/tree/main)
