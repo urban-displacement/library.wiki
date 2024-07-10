@@ -56,6 +56,7 @@ View(vars)
 * [slides](https://walker-data.com/umich-workshop-2023/python/#1)
 * [pygris package documentation](https://walker-data.com/pygris/)
 * [Spatial Data Science for Social Geography](https://martinfleischmann.net/sds/)
+* [UW Geospatial Data Analysis Course](https://github.com/UW-GDA)
 
 ***
 
