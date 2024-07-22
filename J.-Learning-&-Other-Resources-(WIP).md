@@ -79,6 +79,9 @@ View(vars)
 * [Tutorial](https://developers.google.com/earth-engine/guides/getstarted)
 * [Mapping Time-Series Satellite Images with Google Earth Engine API](https://dlab.berkeley.edu/news/mapping-time-series-satellite-images-google-earth-engine-api-1)
 
+## QGIS
+* [Jeff's School of Cities QGIS tutorial](https://schoolofcities.github.io/mapping-workshops-2023/qgis-intro)
+
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
 
