@@ -21,6 +21,7 @@
 * [R Deep Learning](https://github.com/dlab-berkeley/R-Deep-Learning)
 
 ### US census data in R (`tidycensus`)
+* [Basic usage of tidycensus](https://walker-data.com/tidycensus/articles/basic-usage.html)
 * [Slides](http://walker-data.com/umich-workshop/census-data-in-r/slides/#1)
 * [Github repo](https://github.com/walkerke/umich-workshop) (need [API key](https://api.census.gov/data/key_signup.html))
 * [video recording](https://www.youtube.com/channel/UCCInmWMz0NVF9tA7-uCfUDg)
