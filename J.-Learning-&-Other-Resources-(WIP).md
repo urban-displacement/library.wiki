@@ -81,6 +81,7 @@ View(vars)
 
 ## QGIS
 * [Jeff's School of Cities QGIS tutorial](https://schoolofcities.github.io/mapping-workshops-2023/qgis-intro)
+* [Open Street Map download in QGIS](https://mdl.library.utoronto.ca/tutorials/exporting-map-data-osm-qgis)
 
 ## Git
 * [git training](https://swcarpentry.github.io/git-novice/index.html)
