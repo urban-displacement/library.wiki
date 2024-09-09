@@ -124,6 +124,10 @@ View(vars)
 * [Color palette generator](http://vrl.cs.brown.edu/color)
 * [Generate categorical color palettes](http://vrl.cs.brown.edu/color)
 * [MoMa color palette](https://github.com/BlakeRMills/MoMAColors)
+* [R color palettes](https://r-charts.com/color-palettes/)
+* [Choosing colors in R](http://sthda.com/english/wiki/the-elements-of-choosing-colors-for-great-data-visualization-in-r)
+* [Resources for choosing colors in R](https://www.datanovia.com/en/blog/r-colors-amazing-resources-you-want-to-know/)
+
 
 ## Git
 * branching & merging: [this](https://www.youtube.com/watch?v=QV0kVNvkMxc) & [this](https://www.youtube.com/watch?v=XX-Kct0PfFc)
