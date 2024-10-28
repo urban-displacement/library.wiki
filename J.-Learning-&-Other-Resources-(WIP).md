@@ -127,11 +127,15 @@ View(vars)
 * [R color palettes](https://r-charts.com/color-palettes/)
 * [Choosing colors in R](http://sthda.com/english/wiki/the-elements-of-choosing-colors-for-great-data-visualization-in-r)
 * [Resources for choosing colors in R](https://www.datanovia.com/en/blog/r-colors-amazing-resources-you-want-to-know/)
+* [Data visualization guide](https://data.europa.eu/apps/data-visualisation-guide/)
 
 
 ## Git
 * branching & merging: [this](https://www.youtube.com/watch?v=QV0kVNvkMxc) & [this](https://www.youtube.com/watch?v=XX-Kct0PfFc)
 * [removing data from commit history of repository](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
+
+# Regex
+* [regex cheatsheet](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
 ## Berkeley statistical consulting
 * https://statistics.berkeley.edu/consulting
